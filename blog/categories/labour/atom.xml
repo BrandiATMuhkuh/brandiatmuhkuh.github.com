@@ -2,20 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 
   <title><![CDATA[Category: labour | Jürgen Brandstetter's AKA BrandiATMuhkuh]]></title>
-  <link href="http://muhkuh.me/blog/categories/labour/atom.xml" rel="self"/>
-  <link href="http://muhkuh.me/"/>
+  <link href="https://brandstetter.io/blog/categories/labour/atom.xml" rel="self"/>
+  <link href="https://brandstetter.io/"/>
   <updated>2016-10-24T22:21:12+02:00</updated>
   <id>http://muhkuh.me/</id>
   <author>
     <name><![CDATA[Jürgen]]></name>
     
   </author>
-  <generator uri="http://octopress.org/">Octopress</generator>
 
   
   <entry>
     <title type="html"><![CDATA[Humans, it is time to replace labor and step up!]]></title>
-    <link href="http://muhkuh.me/blog/2013/11/05/humans/"/>
+    <link href="https://brandstetter.io/blog/2013/11/05/humans/"/>
     <updated>2013-11-05T16:53:00+01:00</updated>
     <id>http://muhkuh.me/blog/2013/11/05/humans</id>
     <content type="html"><![CDATA[<p><blockquote><p>Freedom is not to do what you want. Feedom is not to do what you don&rsquo;t want.</p><footer><strong>Unknown</strong></footer></blockquote></p>

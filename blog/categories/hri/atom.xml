@@ -2,20 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 
   <title><![CDATA[Category: HRI | Jürgen Brandstetter's AKA BrandiATMuhkuh]]></title>
-  <link href="http://muhkuh.me/blog/categories/hri/atom.xml" rel="self"/>
-  <link href="http://muhkuh.me/"/>
+  <link href="https://brandstetter.io/blog/categories/hri/atom.xml" rel="self"/>
+  <link href="https://brandstetter.io/"/>
   <updated>2016-10-24T22:21:12+02:00</updated>
   <id>http://muhkuh.me/</id>
   <author>
     <name><![CDATA[Jürgen]]></name>
     
   </author>
-  <generator uri="http://octopress.org/">Octopress</generator>
 
   
   <entry>
     <title type="html"><![CDATA[Inspiration]]></title>
-    <link href="http://muhkuh.me/blog/2013/05/10/inspiration/"/>
+    <link href="https://brandstetter.io/blog/2013/05/10/inspiration/"/>
     <updated>2013-05-10T20:29:00+02:00</updated>
     <id>http://muhkuh.me/blog/2013/05/10/inspiration</id>
     <content type="html"><![CDATA[<p>Inspired by <a href="http://marcua.net/writing/gradschool-guide/">Adam Marcus grodschool guide</a> I thought it would be a good idea to post about my PhD.</p>
