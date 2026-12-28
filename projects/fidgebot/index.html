@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fidgebot – Jürgen Brandstetter, PhD</title>
+<meta name="description" content="A robot that walks up to your desk and gets you to take a break. Microsoft Research."><link rel="canonical" href="https://brandstetter.io/projects/fidgebot/"><link rel="icon" href="/favicon.png"><meta property="og:title" content="Fidgebot – Jürgen Brandstetter, PhD"><meta property="og:description" content="A robot that walks up to your desk and gets you to take a break. Microsoft Research."><meta property="og:image" content="https://brandstetter.io/images/projects/fidgebot2-web.webp"><meta property="og:url" content="https://brandstetter.io/projects/fidgebot/">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;overflow-wrap:break-word}img{max-width:100%;height:auto;display:block}figure{margin:0}ul,ol{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}a{color:inherit}h1,h2,h3{text-wrap:balance}time{font-variant-numeric:tabular-nums}
+.todo{background:#ffe9a8;color:#5c4300;padding:1px 6px;font-style:normal}@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.cards a,.cards li>div{display:block;text-decoration:none;color:inherit}.im{aspect-ratio:3/2;overflow:hidden;background:var(--tile)}.im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.im.phone{display:grid;place-items:end center;padding-top:7%}.im.phone img{width:44%;height:100%;object-fit:cover;object-position:top}.cards a:hover img{transform:scale(1.03)}.cards a:focus-visible{outline:3px solid var(--ac);outline-offset:4px}
+.im.none{display:grid;place-items:center;border:2px dashed var(--line)}.im.none span{background:#ffe9a8;color:#5c4300;padding:2px 10px;font-size:15px}
+.pics{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.pics img{max-height:520px;width:auto;height:auto;object-fit:contain}.pics img:only-child{max-width:100%}iframe{width:100%;aspect-ratio:16/9;height:auto;border:0}article ul{list-style:disc;padding-left:22px}
+
+.shot{position:relative}.spot{position:absolute;left:27.5%;width:9%;top:46%;height:36%;background:none;border:0;padding:0;border-radius:50%}.spot:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.mode{position:fixed;z-index:9;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:4px;background:#111;border:1px solid #444;border-radius:10px;view-transition-name:mode}.mode button{font:500 14px/1 -apple-system,"Segoe UI",sans-serif;padding:10px 16px;border:0;border-radius:7px;background:none;color:#ccc;cursor:pointer}.mode button:hover{color:#fff}.mode button:focus-visible{outline:3px solid #7fc4ff;outline-offset:2px}body{padding-bottom:0!important}
+</style>
+<style id="quiet">@font-face{font-family:NR;src:url(/css/fonts/newsreader.woff2);font-weight:300 800;font-display:swap;}@font-face{font-family:NR;src:url(/css/fonts/newsreader-i.woff2);font-weight:300 800;font-display:swap;font-style:italic;}
+:root{--bg:#fff;--ink:#1b1d1c;--dim:#626866;--line:#cfd5d2;--tile:#e9edeb;--ac:#0b7a57}
+@media(prefers-color-scheme:dark){:root{--bg:#141716;--ink:#e6e9e7;--dim:#98a09c;--line:#3a413e;--tile:#232927;--ac:#5fd3a8}}
+body{background:var(--bg);color:var(--ink);font:400 19px/1.55 NR,Georgia,serif}header,main{max-width:1160px;margin:auto;padding:0 32px}
+header{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:17px}header a{text-decoration:none;color:var(--dim)}header a:first-child{color:var(--ink);margin-right:auto}header a:hover{color:var(--ac)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin:24px 0 44px}.intro h1{margin:0}.banner img{width:100%;aspect-ratio:2.6;object-fit:cover;object-position:left}h1{font-size:50px;line-height:1.08;font-weight:500;letter-spacing:-.02em;margin-bottom:20px}.intro p{font-size:22px;line-height:1.45}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}h3{font-size:21px;font-weight:600;line-height:1.3}.help p,.tx p{color:var(--dim);line-height:1.45}
+section{margin-top:80px}h2{font-size:32px;font-weight:500;line-height:1.2;margin-bottom:22px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}.tx{padding-top:12px}.cards a:hover h3{color:var(--ac)}
+.papers li{display:grid;grid-template-columns:64px 1fr;margin-bottom:10px}.papers time,.v{color:var(--dim)}.v{font-style:italic}.papers a,article a{text-decoration-color:var(--line);text-underline-offset:4px}
+.hero{background:var(--tile)}.hero img{width:100%;max-height:600px;object-fit:cover}.hero.phone{display:grid;place-items:center;padding:40px}.hero.phone img{width:auto;max-height:560px}
+.lead{max-width:680px;margin:40px auto 40px}.lead p{font-size:24px;line-height:1.4;color:var(--dim)}.lead h1{margin-bottom:12px}article>p,article>ul,article>h2,article>ol{max-width:680px;margin-left:auto;margin-right:auto;margin-bottom:22px}article>h2{font-size:25px;margin-top:40px;margin-bottom:10px}.pics,iframe{margin:32px 0;display:flex}
+.next{max-width:680px;margin:72px auto 40px}.next li{max-width:420px}
+@media(max-width:860px){.intro{grid-template-columns:1fr;gap:20px;margin-top:0}.cards{grid-template-columns:1fr 1fr}.help{grid-template-columns:1fr;gap:20px}}@media(max-width:560px){header,main{padding-left:20px;padding-right:20px}.cards{grid-template-columns:1fr}.banner img{aspect-ratio:1.6}h1{font-size:38px}section{margin-top:60px}}
+
+.pp,.home .what h2{display:none}header{align-items:center;position:relative}header nav{display:contents}.mode button[data-set=quiet]{background:#fff;color:#111}.sheet{padding-bottom:110px}header nav a:first-child{color:var(--dim);margin-right:0}header nav a:first-child:hover{color:var(--ac)}.what{margin-top:0}figure{margin:0}.spot{cursor:pointer}
+footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
+@media(max-width:560px){.spot{left:42.5%;width:14%}footer{padding:0 20px 32px}header .name{flex-basis:100%;line-height:34px}}</style>
+<style id="paper" media="not all">@font-face{font-family:SX;src:url(/css/fonts/stix.woff2);font-weight:300 800;font-display:swap;}@font-face{font-family:SX;src:url(/css/fonts/stix-i.woff2);font-weight:300 800;font-display:swap;font-style:italic;}
+:root{--tile:#e9ebee;--line:#b9bec6;--ac:#0b4fa8}body{background:#e4e7eb;color:#111;font:400 17px/1.5 SX,"Times New Roman",serif;padding:40px 16px}
+.sheet{background:#fff;max-width:1040px;margin:auto;padding:64px 72px;box-shadow:0 1px 3px #0003}.top{text-align:center;margin-bottom:32px}h1{font-size:40px;line-height:1.15;font-weight:500;margin-bottom:14px}.top p{font-size:18px}a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}.l{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+.abs{max-width:640px;margin:0 auto 32px;font-size:17px}figure img{width:100%}figcaption{margin-top:8px;font-size:16px}
+main{counter-reset:s}section{margin-top:44px}section>h2:before{counter-increment:s;content:counter(s) "\2002"}h2{font-size:23px;font-weight:700;margin-bottom:14px}.help{columns:3;column-gap:28px}.help li{break-inside:avoid;margin-bottom:12px}h3{font-size:18px;font-weight:600;font-style:italic}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px}.tx{padding-top:8px}.tx h3,.tx p{display:inline}.tx h3 b{font-style:normal;font-weight:700}.tx h3:after{content:". "}.cards a:hover h3{color:var(--ac)}.cards a:hover{text-decoration:none}
+.ref{counter-reset:r}.ref li{counter-increment:r;padding-left:32px;position:relative;margin-bottom:6px}.ref li:before{content:"["counter(r)"]";position:absolute;left:0}.ref time{margin-right:6px}.ref div{display:inline}.v{font-style:italic}
+.hero img{width:100%;max-height:520px;object-fit:cover}.hero.phone{background:var(--tile);display:grid;place-items:center;padding:32px}.hero.phone img{width:auto;max-height:480px}article{columns:2;column-gap:36px;margin-top:28px}article>p,article>ul{margin-bottom:12px}article>h2{font-size:19px;margin:18px 0 6px;break-after:avoid}.pics{break-inside:avoid;margin:14px 0}.pics img{max-height:380px}.next{margin-top:48px}.next li{max-width:420px}
+@media(max-width:760px){body{padding:0}.sheet{padding:32px 20px 90px;box-shadow:none}h1{font-size:30px}.cards{grid-template-columns:1fr}article,.help{columns:1}}
+
+.sheet{display:flex;flex-direction:column}main,.intro,.lead{display:contents}.sheet h1,.where,header,.abs{order:1;text-align:center}header{order:3;font-size:18px;margin-bottom:32px}.where{order:2;font-size:18px}.abs{order:4;text-align:left;width:100%}
+.banner,.hero,section,article,.next{order:5}footer{order:6;margin-top:48px}.home .name{display:none}.page header nav{display:none}header nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+body{counter-reset:s f 1}main{counter-reset:none}section .tx h3:before{counter-increment:f;content:"Figure " counter(f) ". ";font-style:normal;font-weight:700}.banner{margin:0}
+footer{text-align:center}
+.mode button[data-set=paper]{background:#fff;color:#111}body{padding-bottom:90px!important}@media(max-width:760px){body{padding-bottom:0!important}.sheet{padding-bottom:110px}}
+</style>
+<script>
+(function(){var d=document,q=d.getElementById("quiet"),p=d.getElementById("paper"),k="style";
+function set(v){q.media=v=="paper"?"not all":"all";p.media=v=="paper"?"all":"not all";mark()}
+function mark(){d.querySelectorAll("[data-set]").forEach(function(b){b.setAttribute("aria-pressed",String((b.dataset.set=="paper")==(p.media=="all")))})}
+function get(){try{return localStorage.getItem(k)}catch(e){}}
+set(get());
+function now(){return p.media=="all"?"paper":"quiet"}
+function flip(){to(now()=="paper"?"quiet":"paper")}
+function to(v){if(v==now())return;try{localStorage.setItem(k,v)}catch(e){}
+if(d.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches)d.startViewTransition(function(){set(v)});else set(v)}
+addEventListener("pageshow",function(){set(get()||(p.media=="all"?"paper":"quiet"))});
+d.addEventListener("click",function(e){var b=e.target.closest("[data-set]");if(b)to(b.dataset.set);else if(e.target.closest("[data-flip]"))flip()});
+d.addEventListener("keydown",function(e){if(e.key.toLowerCase()=="p"&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.repeat&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))flip()});
+})()</script>
+</head>
+<body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><span class=pp>, 2014</span><nav><a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
+<main><div class="hero " style="view-transition-name:fidgebot"><img src="/images/projects/fidgebot2-web.webp" width="500" height="281" alt="Fidgebot"></div><div class="lead"><h1>Fidgebot</h1><p class="abs"><b class="pp">Abstract. </b>A robot that walks up to your desk and gets you to take a break. Microsoft Research.</p></div>
+<article>
+<p><a href="http://fuse.microsoft.com/">FUSE Labs</a></p>
+<p>During my time at the FUSE Labs (Microsoft Research) I developed with <a href="http://www.katilondon.com/bio.html">Kati London (MSR)</a> and <a href="https://noahliebman.net/">Noah Liebman(NU)</a> a two tier tool to persuade co-workers to do more (mico)exercises during work hours. The reason for that was that most societies work in their offices setting down, which creates many long term health issues. The two tier were divided into a screen based notification system and a social robot (NAO) based notification system.</p>
+
+<p>Before participants could use any of these two systems, they were asked to set their daily goals. We didn&rsquo;t want to preset goals for all employees, as each one had to reach their own set goal; it&rsquo;s more persuasive this way! One of our systems was set to approach the employee and provoke a micro-exercise.
+</p><div class="pics"><img src="/images/projects/fidgebot4-web.webp" width="500" height="214" alt="" loading="lazy"></div>
+<p>After the participant is set up. Our system will use one of the following two methods. Participant one would get a screen based notification. We simply used a modern HTML5 notifications for that.
+</p><div class="pics"><img src="/images/projects/fidgebot5-web.webp" width="250" height="410" alt="" loading="lazy"> </div><p>For participant two, we sent a notification to NAO to wake her up (Yes NAO is a female). NAO would than walk to the participant and ask if s/he wants to do a short break with her.</p>
+<p>If the participant agrees, NAO then starts a random micro-exercise. In the following pictures NAO and two participants are dancing the <a href="https://www.youtube.com/watch?v=4xmV5uHWNag">chicken dance</a>. Always amuses Microsoft employees.
+</p><div class="pics"><img src="/images/projects/fidgebot3-web.webp" width="400" height="225" alt="" loading="lazy"></div>
+<p><strong>Project link(s):</strong> <a href="http://blog.fuselabs.org/post/97150732716/working-out-while-working">Working Out While Working</a>, <a href="http://blog.fuselabs.org/post/97247581736/fidgebot-by-the-numbers">Fidgebot by the Numbers</a>, <a href="http://blog.fuselabs.org/post/97308195741/fidgebot-robot-experience">Fidgebot: Robot Experience</a> <br />
+<strong>Project Presentation: </strong> <a href="https://mix.office.com/watch/1txuvzwh356d8">https://mix.office.com/watch/1txuvzwh356d8</a> <br /></p>
+<h2>Technologies Used</h2>
+<ul>
+
+<li><a href="https://www.python.org/">Python</a> Used as webserver as well as NAO script language</li>
+
+<li><a href="http://doc.aldebaran.com/2-1/naoqi/index.html">NAOqi</a> Is the SDK used to control <a href="https://www.aldebaran.com/en/humanoid-robot/nao-robot">NAO</a> robots</li>
+</ul>
+</article><div class="next"><h2>Next project</h2><ul class="cards" style="display:block">
+<li><a href="/projects/rehab/"><div class="im " style="view-transition-name:rehab"><img src="/images/projects/finalMapSituation-web.webp" width="1024" height="401" alt="" loading=lazy></div><div class="tx"><h3>Rehabilitation game</h3><p>A game for people who have lost an arm, built around how they feel. Master’s thesis.</p></div></a></li></ul></div>
+</main></div>
+<div class="mode" role="group" aria-label="Page style"><button data-set="quiet">Web</button><button data-set="paper">Paper</button></div></body></html>

@@ -1,373 +1,92 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jürgen Brandstetter</title>
-<meta name="description" content="Jürgen Brandstetter: projects, publications and work experience.">
-<link rel="canonical" href="https://brandstetter.io/">
-<link rel="icon" href="/favicon.png">
-<link rel="alternate" type="application/atom+xml" title="Jürgen Brandstetter" href="/atom.xml">
-<link rel="stylesheet" href="/css/site.css">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jürgen Brandstetter, PhD</title>
+<meta name="description" content="Founding engineer and AI harness builder. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."><link rel="canonical" href="https://brandstetter.io/"><link rel="icon" href="/favicon.png"><link rel="alternate" type="application/atom+xml" title="Jürgen Brandstetter" href="/atom.xml"><meta property="og:title" content="Jürgen Brandstetter, PhD"><meta property="og:description" content="Founding engineer and AI harness builder. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."><meta property="og:image" content="https://brandstetter.io/images/projects/myNaoFriends-web.webp"><meta property="og:url" content="https://brandstetter.io/">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;overflow-wrap:break-word}img{max-width:100%;height:auto;display:block}figure{margin:0}ul,ol{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}a{color:inherit}h1,h2,h3{text-wrap:balance}time{font-variant-numeric:tabular-nums}
+.todo{background:#ffe9a8;color:#5c4300;padding:1px 6px;font-style:normal}@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.cards a,.cards li>div{display:block;text-decoration:none;color:inherit}.im{aspect-ratio:3/2;overflow:hidden;background:var(--tile)}.im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.im.phone{display:grid;place-items:end center;padding-top:7%}.im.phone img{width:44%;height:100%;object-fit:cover;object-position:top}.cards a:hover img{transform:scale(1.03)}.cards a:focus-visible{outline:3px solid var(--ac);outline-offset:4px}
+.im.none{display:grid;place-items:center;border:2px dashed var(--line)}.im.none span{background:#ffe9a8;color:#5c4300;padding:2px 10px;font-size:15px}
+.pics{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.pics img{max-height:520px;width:auto;height:auto;object-fit:contain}.pics img:only-child{max-width:100%}iframe{width:100%;aspect-ratio:16/9;height:auto;border:0}article ul{list-style:disc;padding-left:22px}
+
+.shot{position:relative}.spot{position:absolute;left:27.5%;width:9%;top:46%;height:36%;background:none;border:0;padding:0;border-radius:50%}.spot:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.mode{position:fixed;z-index:9;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:4px;background:#111;border:1px solid #444;border-radius:10px;view-transition-name:mode}.mode button{font:500 14px/1 -apple-system,"Segoe UI",sans-serif;padding:10px 16px;border:0;border-radius:7px;background:none;color:#ccc;cursor:pointer}.mode button:hover{color:#fff}.mode button:focus-visible{outline:3px solid #7fc4ff;outline-offset:2px}body{padding-bottom:0!important}
+</style>
+<style id="quiet">@font-face{font-family:NR;src:url(/css/fonts/newsreader.woff2);font-weight:300 800;font-display:swap;}@font-face{font-family:NR;src:url(/css/fonts/newsreader-i.woff2);font-weight:300 800;font-display:swap;font-style:italic;}
+:root{--bg:#fff;--ink:#1b1d1c;--dim:#626866;--line:#cfd5d2;--tile:#e9edeb;--ac:#0b7a57}
+@media(prefers-color-scheme:dark){:root{--bg:#141716;--ink:#e6e9e7;--dim:#98a09c;--line:#3a413e;--tile:#232927;--ac:#5fd3a8}}
+body{background:var(--bg);color:var(--ink);font:400 19px/1.55 NR,Georgia,serif}header,main{max-width:1160px;margin:auto;padding:0 32px}
+header{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:17px}header a{text-decoration:none;color:var(--dim)}header a:first-child{color:var(--ink);margin-right:auto}header a:hover{color:var(--ac)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin:24px 0 44px}.intro h1{margin:0}.banner img{width:100%;aspect-ratio:2.6;object-fit:cover;object-position:left}h1{font-size:50px;line-height:1.08;font-weight:500;letter-spacing:-.02em;margin-bottom:20px}.intro p{font-size:22px;line-height:1.45}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}h3{font-size:21px;font-weight:600;line-height:1.3}.help p,.tx p{color:var(--dim);line-height:1.45}
+section{margin-top:80px}h2{font-size:32px;font-weight:500;line-height:1.2;margin-bottom:22px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}.tx{padding-top:12px}.cards a:hover h3{color:var(--ac)}
+.papers li{display:grid;grid-template-columns:64px 1fr;margin-bottom:10px}.papers time,.v{color:var(--dim)}.v{font-style:italic}.papers a,article a{text-decoration-color:var(--line);text-underline-offset:4px}
+.hero{background:var(--tile)}.hero img{width:100%;max-height:600px;object-fit:cover}.hero.phone{display:grid;place-items:center;padding:40px}.hero.phone img{width:auto;max-height:560px}
+.lead{max-width:680px;margin:40px auto 40px}.lead p{font-size:24px;line-height:1.4;color:var(--dim)}.lead h1{margin-bottom:12px}article>p,article>ul,article>h2,article>ol{max-width:680px;margin-left:auto;margin-right:auto;margin-bottom:22px}article>h2{font-size:25px;margin-top:40px;margin-bottom:10px}.pics,iframe{margin:32px 0;display:flex}
+.next{max-width:680px;margin:72px auto 40px}.next li{max-width:420px}
+@media(max-width:860px){.intro{grid-template-columns:1fr;gap:20px;margin-top:0}.cards{grid-template-columns:1fr 1fr}.help{grid-template-columns:1fr;gap:20px}}@media(max-width:560px){header,main{padding-left:20px;padding-right:20px}.cards{grid-template-columns:1fr}.banner img{aspect-ratio:1.6}h1{font-size:38px}section{margin-top:60px}}
+
+.pp,.home .what h2{display:none}header{align-items:center;position:relative}header nav{display:contents}.mode button[data-set=quiet]{background:#fff;color:#111}.sheet{padding-bottom:110px}header nav a:first-child{color:var(--dim);margin-right:0}header nav a:first-child:hover{color:var(--ac)}.what{margin-top:0}figure{margin:0}.spot{cursor:pointer}
+footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
+@media(max-width:560px){.spot{left:42.5%;width:14%}footer{padding:0 20px 32px}header .name{flex-basis:100%;line-height:34px}}</style>
+<style id="paper" media="not all">@font-face{font-family:SX;src:url(/css/fonts/stix.woff2);font-weight:300 800;font-display:swap;}@font-face{font-family:SX;src:url(/css/fonts/stix-i.woff2);font-weight:300 800;font-display:swap;font-style:italic;}
+:root{--tile:#e9ebee;--line:#b9bec6;--ac:#0b4fa8}body{background:#e4e7eb;color:#111;font:400 17px/1.5 SX,"Times New Roman",serif;padding:40px 16px}
+.sheet{background:#fff;max-width:1040px;margin:auto;padding:64px 72px;box-shadow:0 1px 3px #0003}.top{text-align:center;margin-bottom:32px}h1{font-size:40px;line-height:1.15;font-weight:500;margin-bottom:14px}.top p{font-size:18px}a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}.l{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+.abs{max-width:640px;margin:0 auto 32px;font-size:17px}figure img{width:100%}figcaption{margin-top:8px;font-size:16px}
+main{counter-reset:s}section{margin-top:44px}section>h2:before{counter-increment:s;content:counter(s) "\2002"}h2{font-size:23px;font-weight:700;margin-bottom:14px}.help{columns:3;column-gap:28px}.help li{break-inside:avoid;margin-bottom:12px}h3{font-size:18px;font-weight:600;font-style:italic}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:32px}.tx{padding-top:8px}.tx h3,.tx p{display:inline}.tx h3 b{font-style:normal;font-weight:700}.tx h3:after{content:". "}.cards a:hover h3{color:var(--ac)}.cards a:hover{text-decoration:none}
+.ref{counter-reset:r}.ref li{counter-increment:r;padding-left:32px;position:relative;margin-bottom:6px}.ref li:before{content:"["counter(r)"]";position:absolute;left:0}.ref time{margin-right:6px}.ref div{display:inline}.v{font-style:italic}
+.hero img{width:100%;max-height:520px;object-fit:cover}.hero.phone{background:var(--tile);display:grid;place-items:center;padding:32px}.hero.phone img{width:auto;max-height:480px}article{columns:2;column-gap:36px;margin-top:28px}article>p,article>ul{margin-bottom:12px}article>h2{font-size:19px;margin:18px 0 6px;break-after:avoid}.pics{break-inside:avoid;margin:14px 0}.pics img{max-height:380px}.next{margin-top:48px}.next li{max-width:420px}
+@media(max-width:760px){body{padding:0}.sheet{padding:32px 20px 90px;box-shadow:none}h1{font-size:30px}.cards{grid-template-columns:1fr}article,.help{columns:1}}
+
+.sheet{display:flex;flex-direction:column}main,.intro,.lead{display:contents}.sheet h1,.where,header,.abs{order:1;text-align:center}header{order:3;font-size:18px;margin-bottom:32px}.where{order:2;font-size:18px}.abs{order:4;text-align:left;width:100%}
+.banner,.hero,section,article,.next{order:5}footer{order:6;margin-top:48px}.home .name{display:none}.page header nav{display:none}header nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+body{counter-reset:s f 1}main{counter-reset:none}section .tx h3:before{counter-increment:f;content:"Figure " counter(f) ". ";font-style:normal;font-weight:700}.banner{margin:0}
+footer{text-align:center}
+.mode button[data-set=paper]{background:#fff;color:#111}body{padding-bottom:90px!important}@media(max-width:760px){body{padding-bottom:0!important}.sheet{padding-bottom:110px}}
+</style>
+<script>
+(function(){var d=document,q=d.getElementById("quiet"),p=d.getElementById("paper"),k="style";
+function set(v){q.media=v=="paper"?"not all":"all";p.media=v=="paper"?"all":"not all";mark()}
+function mark(){d.querySelectorAll("[data-set]").forEach(function(b){b.setAttribute("aria-pressed",String((b.dataset.set=="paper")==(p.media=="all")))})}
+function get(){try{return localStorage.getItem(k)}catch(e){}}
+set(get());
+function now(){return p.media=="all"?"paper":"quiet"}
+function flip(){to(now()=="paper"?"quiet":"paper")}
+function to(v){if(v==now())return;try{localStorage.setItem(k,v)}catch(e){}
+if(d.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches)d.startViewTransition(function(){set(v)});else set(v)}
+addEventListener("pageshow",function(){set(get()||(p.media=="all"?"paper":"quiet"))});
+d.addEventListener("click",function(e){var b=e.target.closest("[data-set]");if(b)to(b.dataset.set);else if(e.target.closest("[data-flip]"))flip()});
+d.addEventListener("keydown",function(e){if(e.key.toLowerCase()=="p"&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.repeat&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))flip()});
+})()</script>
 </head>
-<body>
-<nav><div class="wrap">
-<a href="/">Home</a>
-<a href="/projects/">Projects</a>
-<a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a>
-<span class="social">
-<a href="https://github.com/BrandiATMuhkuh">GitHub</a>
-<a href="https://linkedin.com/in/brandiatmuhkuh">LinkedIn</a>
-<a href="https://twitter.com/BrandiATMuhkuh">Twitter</a>
-</span>
-</div></nav>
-<main class="wrap">
-<h1 class="title">Hi I'm Jürgen Brandstetter</h1>
-<section class="card"><img class="me" src="/images/projects/mec2-web.webp" width="200" height="200" alt="Jürgen Brandstetter">
-<p>
-Currently, I’m a PhD student in Human Robot Interaction (HRI) at the Human Interface Technology Laboratory
-New Zealand (HITLabNZ), which is part of the university of Canterbury. I’m also a full stack developer,
-android developer, prototyping enthusiast, User Experience Designer, entrepreneur and design thinking tutor.
-In short, I’m involved in anything that is in hardware or software.</p>
-<p>In other words, I do what I love :D</p>
-</section>
-<section class="card">
-<h1>Affiliation(s)</h1>
-<section class="card">
-<h2>Univeristy of Oxford &amp; Templeton Foundation</h2>
-<p><a href="http://www.ox.ac.uk"><img class="pic" src="/images/frontpage/oxford-web.webp" width="251" height="78" alt="University of Oxford" loading="lazy"></a>
-<a href="http://www.templeton.org"><img class="pic" src="/images/frontpage/primary_logo_RGB-web.webp" width="500" height="52" alt="John Templeton Foundation" loading="lazy"></a>
-</p>
-<p>I&rsquo;m part of a research project called &ldquo;<a
-href="http://www.wordovators.org/">Wordovator</a>&rdquo;. The research is funded by the <a
-href="http://www.templeton.org/">John Templeton Foundation</a> and is led by the Univeristy of Oxford.
-The previour head location was the Northwestern University <a
-href="http://www.northwestern.edu/newscenter/stories/2013/03/playing-computer-games-for-fun-and-research.html">Press
-release for the Wordovator project</a>
-</p>
-</section>
-<section class="card">
-<h2>HITLabNZ &amp; University of Canterbury</h2>
-<p><a href="http://www.hitlabnz.org/"><img class="pic" src="/images/frontpage/hitlab-nz-logo-web.webp" width="300" height="86" alt="HITLabNZ" loading="lazy"></a>
-<a href="http://www.canterbury.ac.nz/"><img class="pic" src="/images/frontpage/uclogo-web.webp" width="300" height="236" alt="University of Canterbury" loading="lazy"></a>
-I am a PhD student at the HITLab NZ which is part of the University of Canterbury.
-</p>
-</section>
-</section>
-<section class="card">
-<h1>Education</h1>
-<section class="card">
-<h2>University of Canterbury</h2>
-<h5>New Zealand (Now)</h5>
-<p><strong>Academic Studies in Human Robot Interaction</strong> <br />
-<strong>Degree:</strong> Doctor of Philosophy (PhD) in Human Interactive Technology
-</p>
-<ul>
-<li>Tutor in Design Thinking and UX Design</li>
-<li>PhD Thesis: Understanding Group Behaviour In The Interaction Between</li>
-<li>Users and Robots with a Focus on Persuasion and Linguistic Cues</li>
-</ul>
-</section>
-<section class="card">
-<h2>Vienna University of Technology</h2>
-<h5>Austria (2011/09 &ndash; 2013/02)</h5>
-<p><strong>Academic Studies in Media Informatics</strong> <br />
-<strong>Degree:</strong> Master of Science in Engineering
-</p>
-<ul>
-<li>Human Computer Interaction</li>
-<li>Software Architecture</li>
-<li>Master Thesis: Positive Impact Games as a Contribution to Movement Rehabilitation</li>
-</ul>
-</section>
-<section class="card">
-<h2>Copenhagen University</h2>
-<h5>Denmark (2011/01 &ndash; 2011/07)</h5>
-<p><strong>Academic Studies in Computer Science</strong> <br />
-<strong>Degree:</strong> Master of Science in Engineering
-</p>
-<ul>
-<li>Cluster Algorithms</li>
-</ul>
-</section>
-<section class="card">
-<h2>Vienna University of Technology</h2>
-<h5>Austria (2007 &ndash; 2011)</h5>
-<p><strong>Academic Studies in Media Informatics</strong> <br />
-<strong>Degree:</strong> Bachelor of Science in Engineering
-</p>
-<ul>
-<li>Software Architecture</li>
-<li>Bachelor Thesis: Applications for GPS on a Smartphone (BSc)</li>
-</ul>
-</section>
-<section class="card">
-<h2>Secondary College HTBLA of Steyr</h2>
-<h5>Austria (2001 &ndash; 2006)</h5>
-<p><strong>Engineering for Electronic and Computer Science</strong> <br />
-<strong>Degree:</strong> University-Entrance Diploma
-</p>
-<ul>
-<li>Hardware Design</li>
-<li>Electronics</li>
-<li>Computer Science</li>
-</ul>
-</section>
-</section>
-<section class="card">
-<h1>Work experience</h1>
-<section class="card">
-<h2>HRI/HCI Research</h2>
-<h5>USA (2014/06 &ndash; 2014/10)</h5>
-<p><strong> Fuse Labs &ndash; Microsoft Research </strong>
-<a href="http://fuse.microsoft.com/">FUSE Labs</a>
-</p>
-<p>During my time at the FUSE Labs (Microsoft Research) I developed with Kati London and Noah Liebman a
-two tier tool to persuade co-workers to do more (mico)exercises during work hours. The reason for that
-was that most societies move to a more and more rigid office type workplace which creates many long term
-health issues. The two tier were divided into a screen based notification system and a social robot
-(NAO) based notification system. My main part of the project was to develop the robot side and implement
-it&rsquo;s navigation and persuasion algorithms.</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor002">Figebot – Workout while working</a></p>
-<p><strong>Technologies Used</strong></p>
-<ul>
-<li><a href="https://www.python.org/">Python</a> Used as webserver as well as NAO script language</li>
-<li><a href="http://doc.aldebaran.com/2-1/naoqi/index.html">NAOqi</a> Is the SDK used to control <a
-href="https://www.aldebaran.com/en/humanoid-robot/nao-robot">NAO</a> robots</li>
-</ul>
-</section>
-<section class="card">
-<h2>Android and Web-App Developer</h2>
-<h5>Austria (2012/07 &ndash; 2013/02)</h5>
-<p><strong> OpenResearch </strong></p>
-<p>During this time at OpenResearch I worked on a HTML5 e-reader implementation and Android application
-for Austria&rsquo;s biggest new paper (HEUTE).</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor5">HEUTE Android</a>, <a
-href="/projects/#anchor4">HEUTE e-reader</a><br />
-<strong>Technologies Used</strong>
-</p>
-<ul>
-<li>Android</li>
-<li>Java</li>
-<li>Ember.js</li>
-<li>HTML5</li>
-<li>Javascript</li>
-</ul>
-</section>
-<section class="card">
-<h2>Project Manager, Chief Software Developer</h2>
-<h5>Austria (2010/07 &ndash; 2011/10)</h5>
-<p><strong> TagAPrice </strong></p>
-<p>TagAPrice is a consumer-created location-aware price comparison platform. It stated as a bachelor
-project but formed into a bigger project over time. It was planed to run as a social enterprise. The
-goal was to make the comsumer-food market more transparent and at the same time help small businesses to
-survive. My jobs went from analyzing the idea and market. Prototyping and designing the user interface.
-Developing the front end. Managing the team. Practically product development with a big focus on
-software development and design.</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor8">Tag A Price</a><br />
-<strong>Technologies Used</strong>
-</p>
-<ul>
-<li>GWT (Google Web Toolkit)</li>
-<li>MongoDB</li>
-<li>Elastic Search</li>
-<li>Open Street Map Api</li>
-</ul>
-</section>
-<section class="card">
-<h2>Android Developer</h2>
-<h5>Austria (2010/09 &ndash; 2011/02)</h5>
-<p><strong> OpenResearch </strong></p>
-<p>During my time at OpenResearch I was part of the development team creating the Android Application for
-OEAMTC. Austria&rsquo;s biggest Automobile club. Parts of that work was to develop cluster algorithms to
-visualize vast amount of geo-locations in a fast and visually appealing way.</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor6">Oeamtc for Android</a><br />
-<strong>Technologies Used</strong>
-</p>
-<ul>
-<li>Android</li>
-<li>Java</li>
-</ul>
-</section>
-<section class="card">
-<h2>Co-Founder, Project Manager, Chief Developer</h2>
-<h5>Austria (2004/01 &ndash; 2010/12)</h5>
-<p><strong> WERistIN </strong></p>
-<p>WERistIN was the name of my company as well as the main product. The goal of WERistIN was to create a
-localized company and club register. The business module was build on a simple subscription module. We
-were also cooperating with tourist-terminal makers and city councils(this was before smartphones). After
-internet technologies started the get mature, we changed from a list base approach (Version 1) to a map
-based approach (<a href="http://weristin.com">Verstin 2</a>).</p>
-<p>My job was to evaluate the market. Work with customers. Work with city councils. Find sponsors and do
-sponsoring. And create and lead the application development.</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor11">WERistin(V1)</a>, <a
-href="/projects/#anchor9">WERistiN(V2)</a><br />
-<strong>Technologies Used</strong>
-</p>
-<ul>
-<li>GWT (Google Web Toolkit)</li>
-<li>PHP</li>
-<li>Javascript</li>
-<li>MySQL</li>
-</ul>
-</section>
-<section class="card">
-<h2>Project Manager, Chief Developer</h2>
-<h5>Austria (2007/04 &ndash; 2007/09)</h5>
-<p><strong> A-K-D Wohnservice GmbH </strong></p>
-<p>A-K-D as a furniture company was changing from a paper based project management solution to a web based
-solution. My working was to develop an ERP solution in collaboration with all employees. That meant
-prototyping, interviewing and analyzing the company and it&rsquo;s information management.</p>
-<p><strong>Project link(s):</strong> <a href="/projects/#anchor13">A-K-D ERP</a><br />
-<strong>Technologies Used</strong>
-</p>
-<ul>
-<li>PHP</li>
-<li>Javascript</li>
-<li>MySQL</li>
-</ul>
-</section>
-</section>
-<section class="card">
-<h1>Publications</h1>
-<p><a href="/papers/can_robots_bribe.pdf">Can a Robot Bribe a Human? The Measurement of the Negative Side of
-Reciprocity in Human Robot Interaction.</a></p>
-<ul>
-<li>ISBN: 978-1-4673-8370-7</li>
-<li>Link: <a
-href="http://dl.acm.org/citation.cfm?id=2906853">http://dl.acm.org/citation.cfm?id=2906853</a></li>
-<li>Year: 2016</li>
-<li>Conference: HRI 2016</li>
-</ul>
-<p><a href="/papers/Receiprocity_in_HRI.pdf">Reciprocity in Human-Robot Interaction: A Quantitative Approach
-Through the Prisoner’s Dilemma and the Ultimatum Game</a></p>
-<ul>
-<li>DOI: 10.1007/s12369-015-0323-x</li>
-<li>Link: <a
-href="https://dx.doi.org/10.1007/s12369-015-0323-x">https://dx.doi.org/10.1007/s12369-015-0323-x</a>
-</li>
-<li>Year: 2015</li>
-<li>Journal: International Journal of Social Robotics</li>
-</ul>
-<p><a href="/papers/Fidgebot_Working_Out_while_Working.pdf">Fidgebot: Working Out while Working</a></p>
-<ul>
-<li>DOI: 10.1145/2701973.2701979</li>
-<li>Link: <a
-href="http://dx.doi.org/10.1145/2701973.2701979">http://dx.doi.org/10.1145/2701973.2701979</a></li>
-<li>Year: 2015</li>
-<li>Conference: HRI 2015</li>
-</ul>
-<p><a
-href="/papers/Making_HRI_Accessible_to_Everyone_Through_Online_Videos_A_proposal_for_a_%CE%BC_MOOC_in_Human_Robot_Interaction.pdf">Making
-HRI Accessible to Everyone Through Online Videos. A proposal for a µMOOC in Human Robot Interaction</a>
-</p>
-<ul>
-<li>Year: 2015</li>
-<li>Conference: HRI 2015</li>
-</ul>
-<p><a href="http://jls.sagepub.com/content/early/2015/04/28/0261927X15584682.full.pdf+html">Participants
-Conform to Humans but Not to Humanoid Robots in an English Past Tense Formation Task</a></p>
-<ul>
-<li>DOI: 10.1177/0261927X15584682</li>
-<li>Link: <a
-href="http://dx.doi.org/10.1177/0261927X15584682">http://dx.doi.org/10.1177/0261927X15584682</a></li>
-<li>Year: 2015</li>
-<li>Journal: Journal of Language &amp; Social Psychology</li>
-</ul>
-<p><a
-href="/papers/Participants_converge_to_humans_but_not_to_humanoid_robots_in_an_English_past_tense_formation_task.pdf">Participants
-converge to humans but not to humanoid robots in an English past tense formation task</a></p>
-<ul>
-<li>Year: 2014</li>
-<li>Conference: Language and Society 2014</li>
-</ul>
-<p><a
-href="/papers/A_peer_pressure_experiment_Recreation_of_the_Asch_conformity_experiment_with_robots.pdf">A
-peer pressure experiment: Recreation of the Asch conformity experiment with robots</a></p>
-<ul>
-<li>DOI: 10.1109/IROS.2014.6942730</li>
-<li>Link: <a
-href="http://dx.doi.org/10.1109/IROS.2014.6942730">http://dx.doi.org/10.1109/IROS.2014.6942730</a>
-</li>
-<li>Year: 2014</li>
-<li>Conference: IROS 2014</li>
-</ul>
-</section>
-<section class="card">
-<h1>Press</h1>
-<ul>
-<li>2014/03/25 <a
-href="http://www.stuff.co.nz/the-press/news/9863410/Can-robots-influence-humans">http://www.stuff.co.nz/the-press/news/9863410/Can-robots-influence-humans</a>
-</li>
-<li>2014/03/25 <a
-href="http://www.3news.co.nz/Robots-can-peer-pressure-humans---study/tabid/423/articleID/337201/Default.aspx">http://www.3news.co.nz/Robots-can-peer-pressure-humans&#8212;study/tabid/423/articleID/337201/Default.aspx</a>
-</li>
-<li>2014/03/24 <a
-href="http://www.scoop.co.nz/stories/SC1403/S00054/uc-researchers-believe-robots-can-persuade-people-to-conform.htm">http://www.scoop.co.nz/stories/SC1403/S00054/uc-researchers-believe-robots-can-persuade-people-to-conform.htm</a>
-</li>
-<li>2014/03/24 <a
-href="http://nz.sports.yahoo.com/news/uc-researchers-believe-robots-persuade-173044642--spt.html">http://nz.sports.yahoo.com/news/uc-researchers-believe-robots-persuade-173044642&#8211;spt.html</a>
-</li>
-<li>2014/03/24 <a
-href="http://www.research.canterbury.ac.nz/rss/news/?feed=news&amp;articleId=1250">http://www.research.canterbury.ac.nz/rss/news/?feed=news&amp;articleId=1250</a>
-</li>
-</ul>
-</section>
-<section class="card">
-<h1>Conferences and Barcamps</h1>
-<p>Since I lived and studied in two of the coolest European cities Vienna and Copenhagen I had the chance to
-attend many conferences and barcamp. The following is a list of nice events I could attend.</p>
-<ul>
-<li>2015/03/2 <a href="http://humanrobotinteraction.org/2016/">HRI 2016</a>, Christchurch
-<ul>
-<li>Part of the organisational team</li>
-<li>Paper presentation <a href="http://dl.acm.org/citation.cfm?id=2906853">Can a Robot Bribe a Human?
-The Measurement of the Negative Side of Reciprocity in Human Robot Interaction.</a></li>
-</ul>
-</li>
-<li>2015/03/2 <a href="http://humanrobotinteraction.org/2015/">HRI 2016</a>, Seattle
-<ul>
-<li>Part of student volunteering team</li>
-</ul>
-</li>
-<li>2014/10/27 <a href="http://icsr2014.org/">ICSR 2014</a>, Sydney
-<ul>
-<li>Part of the International Program Committee</li>
-</ul>
-</li>
-<li>2014/09/14 <a href="http://www.iros2014.org/">IROS 2014</a>, Chichago
-<ul>
-<li>I presented by paper <a href="http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6942730">A peer
-pressure experiment: Recreation of the Asch conformity experiment with robots</a></li>
-</ul>
-</li>
-<li>2013/11/15 <a href="http://sigchinz.acm.org/chinz/2013/">CHI New Zealand</a>, Christchurch
-<ul>
-<li>Helped as organizer and student volunteer</li>
-</ul>
-</li>
-<li>2012/11/09 <a href="http://www.barcamp.at/UxCamp_2012">User Experience Camp 2012</a>, Vienna
-<ul>
-<li>I presented the &ldquo;Sharing fetal movements&rdquo; Project</li>
-</ul>
-</li>
-<li>2012/10/12 <a href="http://www.frogvienna.at/en/">FROG &ndash; Future of Reality and Gaming
-Conference,</a> Vienna</li>
-<li>2012/06/01 <a href="http://www.winquadrat.at/">WIN² Future Conference</a>, Eisenstadt</li>
-<li>2011/05/11 <a href="http://engerom.ku.dk/clickonknowledge/">Click-and-Knowledge Conference 2011</a>,
-Copenhagen</li>
-<li>2011/04/02 <a
-href="https://www.facebook.com/media/set/?set=a.193979223971189.38450.144501958918916&amp;type=3">Matchmingler</a>,
-Entrepreneur Event at Copenhagen Business School</li>
-<li>2011/12/03 <a href="http://www.barcamp.at/OpenDataHackathon_2011">OpenData Hackathon</a>, Vienna</li>
-<li>2011/11/12 <a href="http://www.barcamp.at/UXcamp_2011">User Experience Camp</a>, Vienna</li>
-<li>2012/10/29 <a href="http://www.scibarcampvie.org/index.php/Main_Page">Science BarCamp 2011</a>, Vienna
-</li>
-<li>2010/10/20 <a href="http://www.barcamp.at/Barcamp_Vienna_10/2010">BarCamp and MobileCamp</a>, Vienna
-</li>
-</ul>
-</section>
-</main>
-<footer class="wrap">© Jürgen Brandstetter</footer>
-</body>
-</html>
+<body class="home"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
+<main><div class="intro"><h1><span class="pp">Jürgen Brandstetter, PhD: </span>Founding engineer and AI harness builder</h1><p class="where pp">Linz, Austria, working remotely</p><p class="abs"><b class="pp">Abstract. </b>I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it. I also co-founded amy.app, an AI maths tutor, and did a PhD on how robots persuade people.</p></div><figure class="banner"><div class="shot"><img src="/images/projects/myNaoFriends-web.webp" width="1165" height="471" alt="Jürgen smiling at a table with four small robots"><button class="spot" data-flip aria-label="Poke the robot"></button></div><figcaption class="pp"><b>Figure 1.</b> The author with the robots from the PhD experiments.</figcaption></figure>
+<section class="what"><h2>What I do</h2><ul class="help">
+<li><h3>Founding engineer</h3><p>Architecture, product and code from the first version on, or as your interim Head of Engineering.</p></li>
+<li><h3>AI and agent harnesses</h3><p>The part around the model: tools, context, checks and quality control. For example, a vision system that sorts 20,000+ emails a week.</p></li>
+<li><h3>AI-first teams</h3><p>Hiring, mentoring, and training developers to build, review and debug with AI.</p></li></ul></section>
+<section><h2>Work</h2><ul class="cards">
+<li><div><div class="im " style="view-transition-name:translucent"><img src="/images/projects/site-translucent-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>Translucent</h3><p>AI agents that do the month-end close for finance teams on Xero and QuickBooks.</p></div></div></li>
+<li><div><div class="im " style="view-transition-name:howie"><img src="/images/projects/site-howie-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>Howie Systems</h3><p>An AI brain for construction and real estate data.</p></div></div></li>
+<li><div><div class="im " style="view-transition-name:distill"><img src="/images/projects/site-distill-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>Distill</h3><p>AI outreach for founders and busy leaders: it finds the right people and books the meetings.</p></div></div></li>
+<li><div><div class="im " style="view-transition-name:vendora"><img src="/images/projects/site-vendora-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>Vendora</h3><p>Point of sale, inventory and online shop software for grocery stores.</p></div></div></li>
+<li><div><div class="im " style="view-transition-name:amy"><img src="/images/projects/site-amy-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>amy.app</h3><p>An AI maths tutor. I co-founded it and grew the company to around 25 people as CTO.</p></div></div></li>
+<li><a href="/projects/oeamtc/"><div class="im phone" style="view-transition-name:oeamtc"><img src="/images/projects/oeamtc-web.webp" width="480" height="800" alt="" loading=lazy></div><div class="tx"><h3>ÖAMTC</h3><p>The Android app of Austria’s biggest car club, with live fuel prices nearby.</p></div></a></li>
+<li><a href="/projects/heute/"><div class="im " style="view-transition-name:heute"><img src="/images/projects/screencapture-epaper-heute-at2-web.webp" width="1300" height="601" alt="" loading=lazy></div><div class="tx"><h3>Heute e-paper</h3><p>An HTML5 reader for Austria’s biggest free newspaper, from when Flash was dying.</p></div></a></li>
+<li><a href="/projects/weristin/"><div class="im " style="view-transition-name:weristin"><img src="/images/projects/screencapture-weristin-com-web.webp" width="1300" height="624" alt="" loading=lazy></div><div class="tx"><h3>WERistIN</h3><p>My first company: local business maps, on the web and on tourist terminals.</p></div></a></li></ul></section>
+<section><h2>Academic</h2><ul class="cards">
+<li><a href="/projects/peer-pressure/"><div class="im " style="view-transition-name:peer-pressure"><img src="/images/projects/DSC_4179-web.webp" width="965" height="646" alt="" loading=lazy></div><div class="tx"><h3>Robot peer pressure</h3><p>Can a group of robots talk you into a wrong answer? My PhD experiments.</p></div></a></li>
+<li><a href="/projects/fidgebot/"><div class="im " style="view-transition-name:fidgebot"><img src="/images/projects/fidgebot2-web.webp" width="500" height="281" alt="" loading=lazy></div><div class="tx"><h3>Fidgebot</h3><p>A robot that walks up to your desk and gets you to take a break. Microsoft Research.</p></div></a></li>
+<li><a href="/projects/rehab/"><div class="im " style="view-transition-name:rehab"><img src="/images/projects/finalMapSituation-web.webp" width="1024" height="401" alt="" loading=lazy></div><div class="tx"><h3>Rehabilitation game</h3><p>A game for people who have lost an arm, built around how they feel. Master’s thesis.</p></div></a></li>
+<li><a href="/projects/sportmate/"><div class="im phone" style="view-transition-name:sportmate"><img src="/images/projects/prore3-web.webp" width="600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>SportMate</h3><p>A wristband that shows whether your whole group has done enough sport this week.</p></div></a></li>
+<li><a href="/projects/tagaprice/"><div class="im " style="view-transition-name:tagaprice"><img src="/images/projects/screencapture-beta-tagaprice-org3-web.webp" width="1300" height="690" alt="" loading=lazy></div><div class="tx"><h3>TagAPrice</h3><p>Grocery prices compared, with data entered by shoppers. Bachelor project.</p></div></a></li>
+<li><a href="/projects/fetal/"><div class="im " style="view-transition-name:fetal"><img src="/images/projects/fetal-card-web.webp" width="1600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>Fetal Movements</h3><p>A belt that sends a baby’s kicks to a parent in another country.</p></div></a></li></ul></section>
+<section><h2>Private</h2><ul class="cards">
+<li><a href="/projects/quarto/"><div class="im " style="view-transition-name:quarto"><img src="/images/projects/quarto5-web.webp" width="600" height="450" alt="" loading=lazy></div><div class="tx"><h3>Quarto</h3><p>A board game I couldn’t find in the shops, so I laser cut my own.</p></div></a></li>
+<li><a href="/projects/foursquare/"><div class="im " style="view-transition-name:foursquare"><img src="/images/projects/foresquareSuperMap-web.webp" width="1300" height="668" alt="" loading=lazy></div><div class="tx"><h3>Every Foursquare place</h3><p>336,792 places on a single Google Map.</p></div></a></li>
+<li><a href="/projects/chatbot/"><div class="im " style="view-transition-name:chatbot"><img src="/images/projects/robot-web.webp" width="600" height="337" alt="" loading=lazy></div><div class="tx"><h3>Talk with a chatbot</h3><p>Voice chat with a bot, using only what the browser offers.</p></div></a></li></ul><p style="margin-top:32px"><a href="/projects/">More small and older projects</a></p></section>
+<section class="papers"><h2>Papers</h2><ul class="ref">
+<li><time>2016</time><div><a href="/papers/can_robots_bribe.pdf">Can a Robot Bribe a Human?</a> <span class="v">HRI</span></div></li>
+<li><time>2015</time><div><a href="/papers/Receiprocity_in_HRI.pdf">Reciprocity in Human-Robot Interaction</a> <span class="v">Int. J. of Social Robotics</span></div></li>
+<li><time>2015</time><div><a href="/papers/Fidgebot_Working_Out_while_Working.pdf">Fidgebot: Working Out while Working</a> <span class="v">HRI</span></div></li>
+<li><time>2014</time><div><a href="/papers/A_peer_pressure_experiment_Recreation_of_the_Asch_conformity_experiment_with_robots.pdf">A Peer Pressure Experiment with Robots</a> <span class="v">IROS</span></div></li></ul></section>
+</main></div>
+<div class="mode" role="group" aria-label="Page style"><button data-set="quiet">Web</button><button data-set="paper">Paper</button></div></body></html>
