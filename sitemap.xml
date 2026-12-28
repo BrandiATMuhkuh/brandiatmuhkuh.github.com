@@ -17,10 +17,6 @@
         <lastmod>2015-04-18T11:35:33+02:00</lastmod>
     </url>
     <url>
-        <loc>https://brandstetter.io/robots.txt</loc>
-        <lastmod>2015-04-18T11:35:33+02:00</lastmod>
-    </url>
-    <url>
         <loc>https://brandstetter.io/blog/archives/</loc>
         <lastmod>2015-04-18T11:35:33+02:00</lastmod>
     </url>
@@ -30,10 +26,71 @@
     </url>
     <url>
         <loc>https://brandstetter.io/projects/</loc>
-        <lastmod>2015-04-30T10:38:48+02:00</lastmod>
     </url>
     <url>
         <loc>https://brandstetter.io/</loc>
-        <lastmod>2016-10-24T22:21:04+02:00</lastmod>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/skills/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/amy/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/callgeist/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/chatbot/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/distill/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/fetal/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/fidgebot/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/foursquare/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/heute/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/howie/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/oeamtc/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/peer-pressure/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/quarto/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/rehab/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/sportmate/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/stiglechner/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/tagaprice/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/translucent/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/vendora/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/weristin/</loc>
+    </url>
+    <url>
+        <loc>https://brandstetter.io/projects/line-items/</loc>
     </url>
 </urlset>

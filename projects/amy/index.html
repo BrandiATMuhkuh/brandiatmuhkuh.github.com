@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>amy.app – Jürgen Brandstetter, PhD</title>
+<meta name="description" content="amy.app: an AI maths tutor that finds the gap behind a mistake. I was co-founder and CTO."><link rel="canonical" href="https://brandstetter.io/projects/amy/"><link rel="alternate" type="text/markdown" href="/projects/amy/index.md"><link rel="describedby" type="text/markdown" href="/llms.txt"><link rel="icon" href="/favicon.png"><meta property="og:title" content="amy.app – Jürgen Brandstetter, PhD"><meta property="og:description" content="amy.app: an AI maths tutor that finds the gap behind a mistake. I was co-founder and CTO."><meta property="og:image" content="https://brandstetter.io/images/projects/site-amy-web.webp"><meta property="og:url" content="https://brandstetter.io/projects/amy/">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;overflow-wrap:break-word}img{max-width:100%;height:auto;display:block}figure{margin:0}ul,ol{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}a{color:inherit}h1,h2,h3{text-wrap:balance}time{font-variant-numeric:tabular-nums}
+.todo{background:#ffe9a8;color:#5c4300;padding:1px 6px;font-style:normal}@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+.cards a,.cards li>div{display:block;text-decoration:none;color:inherit}.im{aspect-ratio:3/2;overflow:hidden;background:var(--tile)}.im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.im.phone{display:grid;place-items:end center;padding-top:7%}.im.phone img{width:44%;height:100%;object-fit:cover;object-position:top}.cards a:hover img{transform:scale(1.03)}.cards a:focus-visible{outline:3px solid var(--ac);outline-offset:4px}
+.im.none{display:grid;place-items:center;border:2px dashed var(--line)}.im.none span{background:#ffe9a8;color:#5c4300;padding:2px 10px;font-size:15px}
+.pics{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.pics img{max-height:520px;width:auto;height:auto;object-fit:contain}.pics img:only-child{max-width:100%}iframe{width:100%;aspect-ratio:16/9;height:auto;border:0}article ul{list-style:disc;padding-left:22px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;list-style:none}.tools li{display:flex;align-items:center;gap:9px;font-weight:600;white-space:nowrap}.tools svg{height:24px;width:auto;flex:none}
+.strip{margin:0 0 28px;justify-content:space-between}.strip a{color:var(--ac);text-underline-offset:4px;font-weight:400}
+.sk{display:grid;grid-template-columns:250px 1fr;gap:0 28px;border-top:1px solid var(--line);padding-top:24px;margin-top:40px}.sk .tools{margin-bottom:20px;column-gap:22px}.facts li:only-child{list-style:none;margin-left:-20px}.sk .facts{list-style:disc;padding-left:20px;max-width:680px}.facts li{margin-bottom:8px}.facts a{color:var(--ac);text-decoration-color:var(--line);text-underline-offset:4px}
+@media(max-width:760px){.sk{grid-template-columns:1fr}.strip{display:grid;grid-template-columns:1fr 1fr}}
+@font-face{font-family:SX;src:url(/css/fonts/stix.woff2);font-weight:300 800;font-display:swap}@font-face{font-family:SX;src:url(/css/fonts/stix-i.woff2);font-weight:300 800;font-display:swap;font-style:italic}
+:root{--bg:#fff;--ink:#1b1d1c;--dim:#626866;--line:#cfd5d2;--tile:#e9edeb;--ac:#0b7a57}
+@media(prefers-color-scheme:dark){:root{--bg:#141716;--ink:#e6e9e7;--dim:#98a09c;--line:#3a413e;--tile:#232927;--ac:#5fd3a8}}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.5 SX,"Times New Roman",serif}header,main{max-width:1160px;margin:auto;padding:0 32px}
+header{padding-top:36px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:17px}header a{text-decoration:none;color:var(--dim)}header a:first-child{color:var(--ink);margin-right:auto}header a:hover{color:var(--ac)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin:24px 0 44px}.intro h1{margin:0}.banner img{width:100%;aspect-ratio:2.6;object-fit:cover;object-position:left}h1{font-size:40px;line-height:1.15;font-weight:500;margin-bottom:14px}.intro p{font-size:18px}
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}h3{font-size:18px;font-weight:600;line-height:1.3}.help p,.tx p{color:var(--dim);line-height:1.45}
+section{margin-top:64px}h2{font-size:23px;font-weight:700;line-height:1.2;margin-bottom:18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}.tx{padding-top:12px}.cards a:hover h3{color:var(--ac)}
+.papers li{display:grid;grid-template-columns:64px 1fr;margin-bottom:10px}.papers time,.v{color:var(--dim)}.v{font-style:italic}.papers a,article a{text-decoration-color:var(--line);text-underline-offset:4px}
+.hero{background:var(--tile)}.hero img{width:100%;max-height:600px;object-fit:cover}.hero.phone{display:grid;place-items:center;padding:40px}.hero.phone img{width:auto;max-height:560px}
+.lead{max-width:680px;margin:40px auto 40px}.lead p{font-size:18px;color:var(--dim)}.lead h1{margin-bottom:12px}article>p,article>ul,article>h2,article>ol{max-width:680px;margin-left:auto;margin-right:auto;margin-bottom:22px}article>h2{font-size:19px;margin-top:32px;margin-bottom:10px}.pics,iframe{margin:32px 0;display:flex}
+.next{max-width:680px;margin:72px auto 40px}.next li{max-width:420px}
+@media(max-width:860px){.intro{grid-template-columns:1fr;gap:20px;margin-top:0}.cards{grid-template-columns:1fr 1fr}.help{grid-template-columns:1fr;gap:20px}}@media(max-width:560px){header,main{padding-left:20px;padding-right:20px}.cards{grid-template-columns:1fr}.banner img{aspect-ratio:1.6}h1{font-size:30px}section{margin-top:60px}}
+.home .what h2{display:none}header{align-items:center;position:relative}header nav{display:contents}header nav a:first-child{color:var(--dim);margin-right:0}header nav a:first-child:hover{color:var(--ac)}.what{margin-top:0}figure{margin:0}
+footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
+@media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}</style>
+</head>
+<body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="/projects/">Projects</a> <a href="/skills/">Skills</a> <a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
+<main><div class="hero " style="view-transition-name:amy"><img src="/images/projects/site-amy-web.webp" width="1600" height="1067" alt="amy.app website: The AI tutor making maths easy"></div><div class="lead"><h1>amy.app</h1><p class="abs">My AI maths tutor, from before AI was cool.</p></div>
+<article>
+<p><a href="https://www.amy.app/">Amy</a> was my start-up. I co-founded it in New Zealand, was the CTO, and we did AI before it was cool.</p>
+<p>Amy is a private maths tutor in a chat. When a student makes a mistake, Amy looks for the reason. A mistake in calculus often comes from algebra that was forgotten years ago. Amy teaches the missing piece, checks it, and then goes on.</p>
+<iframe src="https://www.youtube-nocookie.com/embed/5a1HIjHe2W0?rel=0" title="Video: Amy explainer" loading="lazy" allowfullscreen></iframe>
+<h2>What we built</h2>
+<ul>
+<li>Our own maths AI. Language models couldn’t do maths reliably at the time.</li>
+<li>About 25,000 exercises, written and checked by people. Each has a step-by-step solution and the typical mistakes. You can still <a href="https://curriculum.amy.app/ToM">browse them</a>.</li>
+<li>A real-time editor for 100,000+ items, in which several people could work at once.</li>
+<li>A content build that went from 2 days to real time.</li>
+<li>A version for publishers and learning platforms, and later <a href="https://sat.amy.app/">an SAT tutor</a> for students.</li>
+</ul>
+<img src="/images/projects/site-amy-sat-web.webp" width="1600" height="1067" alt="Amy’s SAT tutor: Master the SATs with affordable personalized 1-on-1 tutoring" loading="lazy">
+<h2>The company</h2>
+<p>We started in 2016 in the Flux accelerator in Auckland and grew to around 25 people across 5 continents, fully remote. I was responsible for the architecture of all products, and hired and mentored the tech team.</p>
+<p>In 2020, Open Polytechnic brought Amy into New Zealand classrooms.</p>
+<p>In the end we couldn’t raise more money and closed the company. The tutor is still online.</p>
+<p><strong>Project Link:</strong> <a href="https://www.amy.app/">https://www.amy.app/</a> <br />
+<strong>Company:</strong> amy.app <br />
+<strong>My Job:</strong> Co-founder and CTO <br />
+<strong>Team Members:</strong> around 25 <br />
+<strong>My Age:</strong> 29-38</p>
+<h2>Technologies Used</h2>
+<ul>
+<li>TypeScript and React</li>
+<li>Node.js and Express</li>
+<li>Firebase with Firestore, for everything in real time</li>
+<li>PostgreSQL for search and statistics</li>
+<li><a href="https://katex.org/">KaTeX</a> to show formulas fast</li>
+<li>Stripe for payments and Mixpanel for product tracking</li>
+</ul>
+<h2>Read more</h2>
+<ul>
+<li><a href="https://futurefive.co.nz/story/kiwi-startup-spotlight-ai-math-tutor-democratising-education">AI maths tutor democratising education</a> (FutureFive)</li>
+<li><a href="https://www.openpolytechnic.ac.nz/about-us/news-publications-and-research/news/open-polytechnic-and-jaipuna-partnership-brings-ai-for-maths-to-the-classroom/">AI for maths comes to the classroom</a> (Open Polytechnic)</li>
+<li><a href="https://interfaceonline.co.nz/2020/09/09/meet-amy-the-smart-new-face-of-education/">Meet Amy, the smart new face of education</a> (Interface)</li>
+<li><a href="https://ircai.org/top100/entry/amy-app/">Amy in the IRCAI top 100</a> of AI solutions</li>
+</ul>
+</article><div class="next"><h2>Next project</h2><ul class="cards" style="display:block">
+<li><a href="/projects/oeamtc/"><div class="im phone" style="view-transition-name:oeamtc"><img src="/images/projects/oeamtc-web.webp" width="480" height="800" alt="" loading=lazy></div><div class="tx"><h3>ÖAMTC</h3><p>The Android app of Austria’s biggest car club, with live fuel prices nearby.</p></div></a></li></ul></div>
+</main></div>
+</body></html>

@@ -1,0 +1,48 @@
+# Jürgen Brandstetter, PhD
+
+> Founding engineer and AI harness builder from Linz, Austria. Jürgen joins start-ups to build applied AI: the product, the harness around the model (tools, context, evals), and the engineering team that runs it. Mastra expert, former co-founder and CTO of amy.app, PhD in human-robot interaction.
+
+This is Jürgen's personal website. Every page has a Markdown copy at the same address plus `index.md`. To get in touch, write to j@brandstetter.io.
+
+## About
+
+- [Profile](https://brandstetter.io/index.md): what Jürgen does, all projects, education, experience, papers, press and talks
+- [Skills](https://brandstetter.io/skills/index.md): tools and technologies, and where Jürgen used them
+- [Résumé (PDF)](https://brandstetter.io/Resume_Brandstetter_Jurgen.pdf)
+
+## Work
+
+- [Translucent](https://brandstetter.io/projects/translucent/index.md): AI agents that do the month-end close for finance teams on Xero and QuickBooks. Built on Mastra.
+- [Howie Systems](https://brandstetter.io/projects/howie/index.md): An AI knowledge platform for architecture, engineering and construction. I was head of engineering and built the agent harness.
+- [Distill](https://brandstetter.io/projects/distill/index.md): Distill used AI to write profiles of people and companies. I built the eval system that catches regressions.
+- [Vendora](https://brandstetter.io/projects/vendora/index.md): Vendora makes software for grocery stores. I built the AI that reads invoices and purchase orders and updates the inventory.
+- [Stiglechner](https://brandstetter.io/projects/stiglechner/index.md): Email automation for Stiglechner, a petrol station operator in Linz: AI sorted 20,000 emails a week.
+- [amy.app](https://brandstetter.io/projects/amy/index.md): An AI maths tutor that finds the gap behind a mistake. I was co-founder and CTO.
+
+## Private projects
+
+- [Callgeist](https://brandstetter.io/projects/callgeist/index.md): An open-source MCP server that keeps your AI apps independent of one vendor. Build with one AI, open in another.
+- [Line-Items](https://brandstetter.io/projects/line-items/index.md): Line-Items turns a picture of a receipt into JSON, with every line item. A private project, built in less than two days.
+
+## Elsewhere
+
+- [Mastra case study](https://mastra.ai/customers/translucent): how Translucent built its accounting agent
+- [Mastra workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ): video, Building a Custom Factory in Mastra
+- [GitHub](https://github.com/BrandiATMuhkuh)
+- [LinkedIn](https://www.linkedin.com/in/j-brandstetter)
+
+## Optional
+
+- [All projects](https://brandstetter.io/projects/index.md): the overview, with the small and oldest projects in full
+- [Talk with a chatbot](https://brandstetter.io/projects/chatbot/index.md): Voice chat with a bot, using only what the browser offers.
+- [Fetal Movements](https://brandstetter.io/projects/fetal/index.md): A belt that sends a baby’s kicks to a parent in another country.
+- [Fidgebot](https://brandstetter.io/projects/fidgebot/index.md): A robot that walks up to your desk and gets you to take a break. Microsoft Research.
+- [Every Foursquare place](https://brandstetter.io/projects/foursquare/index.md): 336,792 places on a single Google Map.
+- [Heute e-paper](https://brandstetter.io/projects/heute/index.md): An HTML5 reader for Austria’s biggest free newspaper, from when Flash was dying.
+- [ÖAMTC](https://brandstetter.io/projects/oeamtc/index.md): The Android app of Austria’s biggest car club, with live fuel prices nearby.
+- [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/index.md): Can a group of robots talk you into a wrong answer? My PhD experiments.
+- [Quarto](https://brandstetter.io/projects/quarto/index.md): A board game I couldn’t find in the shops, so I laser cut my own.
+- [Rehabilitation game](https://brandstetter.io/projects/rehab/index.md): A game for people who have lost an arm, built around how they feel. Master’s thesis.
+- [SportMate](https://brandstetter.io/projects/sportmate/index.md): A wristband that shows whether your whole group has done enough sport this week.
+- [TagAPrice](https://brandstetter.io/projects/tagaprice/index.md): Grocery prices compared, with data entered by shoppers. Bachelor project.
+- [WERistIN](https://brandstetter.io/projects/weristin/index.md): My first company: local business maps, on the web and on tourist terminals.
