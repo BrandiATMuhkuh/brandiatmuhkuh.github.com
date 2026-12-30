@@ -113,7 +113,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - 2026: **[Building a Custom Factory in Mastra](https://www.youtube.com/watch?v=8SkQpFqIPIQ)**. Live workshop with Mastra and Translucent’s CEO, 19 November.
 - 2019: **[Technologieplauscherl 67](https://www.technologieplauscherl.at/67/), Linz**. Talk for people with a start-up idea. Slides: [Typical Startup Mistakes (Best of YC)](https://docs.google.com/presentation/d/1R4Ze7qKB5sNO1olteAPOzYnqgbAlfRvXOFLsTCQ1Ksk/edit?usp=sharing).
 - 2016: **[HRI 2016](http://humanrobotinteraction.org/2016/), Christchurch**. Organising team, and presented “Can a Robot Bribe a Human?”
-- 2015: **[HRI 2015](http://humanrobotinteraction.org/2015/)**. Student volunteer.
+- 2015: **[HRI 2015](http://humanrobotinteraction.org/2015/), Portland**. Student volunteer.
 - 2014: **[ICSR 2014](http://icsr2014.org/), Sydney**. International Program Committee.
 - 2014: **[IROS 2014](http://www.iros2014.org/), Chicago**. Presented “A Peer Pressure Experiment with Robots”.
 - 2013: **[CHI New Zealand](http://sigchinz.acm.org/chinz/2013/), Christchurch**. Organiser and student volunteer.
