@@ -10,18 +10,18 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
-## Featured
-
-- [Translucent 2026–now](https://brandstetter.io/projects/translucent/) : AI agents that do the month-end close for finance teams on Xero and QuickBooks.
-- [Callgeist 2026](https://brandstetter.io/projects/callgeist/) : Build an app with one AI and open it in another. One MCP link for all your tools, open source.
-- [Vendora 2025–26](https://brandstetter.io/projects/vendora/) : Point of sale, inventory and online shop software for grocery stores.
-- [Howie Systems 2025–26](https://brandstetter.io/projects/howie/) : An AI brain for construction and real estate data.
-
 ## What I do
 
 - **Founding engineer**: Architecture, product and code from the first version on, or as your interim Head of Engineering.
 - **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. I’m a Mastra expert: [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
+
+## Featured
+
+- [Translucent](https://brandstetter.io/projects/translucent/): 2026–now · CTO. I moved the tech team to AI tools and an agent factory, and built the AI agent for the customers. It does more than 20 accounting tasks with 60–70 tools, and a person approves before it writes anything.
+- [Callgeist](https://brandstetter.io/projects/callgeist/): 2026 · Private project. An app you make in one AI assistant usually stays there. Callgeist stores it, so you can open it in Claude, ChatGPT, Codex, Cursor or VS Code. You add one MCP link, and the app can use the tools of all your other servers. Open source.
+- [Vendora](https://brandstetter.io/projects/vendora/): 2025–26 · AI engineer. Every delivery to a supermarket comes with an invoice that somebody has to type in. I built an AI that reads it, matches each line with the right product and updates the inventory. It knows that “3x6pc” means 18 bottles, and asks a person when a line is unclear.
+- [Howie Systems](https://brandstetter.io/projects/howie/): 2025–26 · Head of Engineering. Architects have decades of knowledge in drawings, reports and emails, but nobody can find it again. I built the agent harness that searches terabytes of files and answers questions, with half a million embeddings from a vision model.
 
 ## More work
 
@@ -35,12 +35,12 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - Kubernetes
 - [All skills](https://brandstetter.io/skills/)
 
-- [Distill](https://brandstetter.io/projects/distill/): AI outreach for founders and busy leaders: it finds the right people and books the meetings.
-- [Stiglechner](https://brandstetter.io/projects/stiglechner/): Email automation for a petrol station operator in Linz: AI sorted 20,000 emails a week, so each person in support could work on one type.
-- [amy.app](https://brandstetter.io/projects/amy/): An AI maths tutor. I co-founded it and grew the company to around 25 people as CTO.
-- [ÖAMTC](https://brandstetter.io/projects/oeamtc/): The Android app of Austria’s biggest car club, with live fuel prices nearby.
-- [Heute e-paper](https://brandstetter.io/projects/heute/): An HTML5 reader for Austria’s biggest free newspaper, from when Flash was dying.
-- [WERistIN](https://brandstetter.io/projects/weristin/): My first company: local business maps, on the web and on tourist terminals.
+- [Distill](https://brandstetter.io/projects/distill/): 2024 · AI engineer (consultant). Distill used AI to write profiles of people and companies. If you improve the prompt for one profile, others can quietly get worse. I built the eval system that notices.
+- [Stiglechner](https://brandstetter.io/projects/stiglechner/): 2024 · AI engineer (consultant). A petrol station operator in Linz got 20,000 emails a week, all in one stream. I built an automation that reads and sorts them, so each person in support could work on one type.
+- [amy.app](https://brandstetter.io/projects/amy/): 2016–25 · Co-founder and CTO. An AI maths tutor, from before AI was cool. When a student makes a mistake, Amy looks for the reason and teaches the missing piece. We grew to around 25 people across 5 continents.
+- [ÖAMTC](https://brandstetter.io/projects/oeamtc/): 2010–11 · Android developer. The app of Austria’s biggest car club. It compares fuel prices nearby and shows the club’s stations. I worked on the interface and wrote my own map clustering for Android.
+- [Heute e-paper](https://brandstetter.io/projects/heute/): 2012–13 · HTML5 developer. Flash was dying and didn’t run on the iPhone. So we built an HTML5 reader for Austria’s biggest free newspaper that works with fingers and with a mouse.
+- [WERistIN](https://brandstetter.io/projects/weristin/): 2004–10 · Co-founder and lead developer. My first company: a local register of companies and clubs, on the web and on tourist terminals in many Austrian cities. The second version was a map for touchscreens.
 
 ## Academic
 
@@ -52,19 +52,19 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - ![University of Copenhagen](https://brandstetter.io/images/frontpage/copenhagen-web.webp)
 - ![John Templeton Foundation](https://brandstetter.io/images/frontpage/primary_logo_RGB-web.webp)
 
-- [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/): Can a group of robots talk you into a wrong answer? My PhD experiments.
-- [Fidgebot](https://brandstetter.io/projects/fidgebot/): A robot that walks up to your desk and gets you to take a break. Microsoft Research.
-- [Rehabilitation game](https://brandstetter.io/projects/rehab/): A game for people who have lost an arm, built around how they feel. Master’s thesis.
-- [SportMate](https://brandstetter.io/projects/sportmate/): A wristband that shows whether your whole group has done enough sport this week.
-- [TagAPrice](https://brandstetter.io/projects/tagaprice/): Grocery prices compared, with data entered by shoppers. Bachelor project.
-- [Fetal Movements](https://brandstetter.io/projects/fetal/): A belt that sends a baby’s kicks to a parent in another country.
+- [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/): 2013–16 · PhD, HIT Lab NZ. Can a group of robots talk you into a wrong answer? I repeated the famous Asch conformity experiment with robots instead of people.
+- [Fidgebot](https://brandstetter.io/projects/fidgebot/): 2014 · Microsoft Research. A robot that walks up to your desk and asks if you want to take a short break. If you say yes, you exercise together. Sometimes it’s the chicken dance.
+- [Rehabilitation game](https://brandstetter.io/projects/rehab/): 2012 · Master’s thesis, TU Wien. A game for people who have lost an arm. Most tools only look at the physical side. This one is built around how the patient feels, from anger to joy.
+- [SportMate](https://brandstetter.io/projects/sportmate/): 2011–12 · Master’s project. A wristband that shows how much sport you and your group did this week. The group only reaches its goal when everybody reaches their own.
+- [TagAPrice](https://brandstetter.io/projects/tagaprice/): 2010–11 · Bachelor project. We buy groceries almost every day, but can’t easily see where they’re cheapest. TagAPrice compared prices that shoppers typed in themselves.
+- [Fetal Movements](https://brandstetter.io/projects/fetal/): 2012 · Master’s project. A friend was pregnant in Vienna while her partner was in Norway. So we made a belt that feels the baby’s kicks and sends them to him.
 
 ## More private projects
 
-- [Line-Items](https://brandstetter.io/projects/line-items/): Take a picture of a receipt and get the data back, with every line item.
-- [Quarto](https://brandstetter.io/projects/quarto/): A board game I couldn’t find in the shops, so I laser cut my own.
-- [Every Foursquare place](https://brandstetter.io/projects/foursquare/): 336,792 places on a single Google Map.
-- [Talk with a chatbot](https://brandstetter.io/projects/chatbot/): Voice chat with a bot, using only what the browser offers.
+- [Line-Items](https://brandstetter.io/projects/line-items/): 2023 · Private project. Take a picture of a receipt and get the shop, the date and every line item back as JSON. My fourth try since 2015, and the first with an LLM. It got to the front page of Hacker News.
+- [Quarto](https://brandstetter.io/projects/quarto/): 2015 · Private project. My mom showed me this board game years ago. I couldn’t find it in the shops, so I made a paper prototype and then laser cut my own.
+- [Every Foursquare place](https://brandstetter.io/projects/foursquare/): 2013 · Private project. Somebody posted a 1 GB dataset of Foursquare places on Hacker News. I put all 336,792 of them on a single Google Map.
+- [Talk with a chatbot](https://brandstetter.io/projects/chatbot/): 2014 · Private project. Talk to a chatbot with your voice and hear it answer, using only what the browser offers.
 
 [More small and older projects](https://brandstetter.io/projects/#older)
 
