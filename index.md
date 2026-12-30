@@ -10,13 +10,20 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
+## Featured
+
+- [Translucent 2026–now](https://brandstetter.io/projects/translucent/) : AI agents that do the month-end close for finance teams on Xero and QuickBooks.
+- [Callgeist 2026](https://brandstetter.io/projects/callgeist/) : Build an app with one AI and open it in another. One MCP link for all your tools, open source.
+- [Vendora 2025–26](https://brandstetter.io/projects/vendora/) : Point of sale, inventory and online shop software for grocery stores.
+- [Howie Systems 2025–26](https://brandstetter.io/projects/howie/) : An AI brain for construction and real estate data.
+
 ## What I do
 
 - **Founding engineer**: Architecture, product and code from the first version on, or as your interim Head of Engineering.
 - **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. I’m a Mastra expert: [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
 
-## Work
+## More work
 
 - Mastra
 - Claude
@@ -28,10 +35,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - Kubernetes
 - [All skills](https://brandstetter.io/skills/)
 
-- [Translucent](https://brandstetter.io/projects/translucent/): AI agents that do the month-end close for finance teams on Xero and QuickBooks.
-- [Howie Systems](https://brandstetter.io/projects/howie/): An AI brain for construction and real estate data.
 - [Distill](https://brandstetter.io/projects/distill/): AI outreach for founders and busy leaders: it finds the right people and books the meetings.
-- [Vendora](https://brandstetter.io/projects/vendora/): Point of sale, inventory and online shop software for grocery stores.
 - [Stiglechner](https://brandstetter.io/projects/stiglechner/): Email automation for a petrol station operator in Linz: AI sorted 20,000 emails a week, so each person in support could work on one type.
 - [amy.app](https://brandstetter.io/projects/amy/): An AI maths tutor. I co-founded it and grew the company to around 25 people as CTO.
 - [ÖAMTC](https://brandstetter.io/projects/oeamtc/): The Android app of Austria’s biggest car club, with live fuel prices nearby.
@@ -55,9 +59,8 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - [TagAPrice](https://brandstetter.io/projects/tagaprice/): Grocery prices compared, with data entered by shoppers. Bachelor project.
 - [Fetal Movements](https://brandstetter.io/projects/fetal/): A belt that sends a baby’s kicks to a parent in another country.
 
-## Private
+## More private projects
 
-- [Callgeist](https://brandstetter.io/projects/callgeist/): Build an app with one AI and open it in another. One MCP link for all your tools, open source.
 - [Line-Items](https://brandstetter.io/projects/line-items/): Take a picture of a receipt and get the data back, with every line item.
 - [Quarto](https://brandstetter.io/projects/quarto/): A board game I couldn’t find in the shops, so I laser cut my own.
 - [Every Foursquare place](https://brandstetter.io/projects/foursquare/): 336,792 places on a single Google Map.
@@ -82,7 +85,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - 2012–13: **Android and web developer, OpenResearch**. The Android app and [e-paper](https://brandstetter.io/projects/heute/) for Heute, one of Austria’s biggest newspapers, and a product comparison app for Geizhals.
 - 2010–11: **Project manager and chief developer, TagAPrice**. A [price comparison platform](https://brandstetter.io/projects/tagaprice/) filled by shoppers.
 - 2010–11: **Android developer, OpenResearch**. The app for [ÖAMTC](https://brandstetter.io/projects/oeamtc/), Austria’s biggest car club: it compares petrol prices, with my own map clustering for Android.
-- 2007: **Project manager and chief developer, A-K-D Wohnservice**. An [ERP system](https://brandstetter.io/projects/#anchor12) that replaced paper in a furniture company.
+- 2007: **Project manager and chief developer, A-K-D Wohnservice**. An [ERP system](https://brandstetter.io/projects/#anchor13) that replaced paper in a furniture company.
 - 2004–10: **Co-founder and chief developer, WERistIN**. A [local register](https://brandstetter.io/projects/weristin/) of companies and clubs, in cooperation with city councils and makers of tourist terminals.
 - 2003–10: **Web developer, self-employed**. Websites for small companies around Linz, on a content system I wrote myself. For one customer I generated 300 pages.
 
