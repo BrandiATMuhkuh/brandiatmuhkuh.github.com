@@ -17,10 +17,10 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
 
 - ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
-- ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
-- ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
 - Mastra
+- ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
 - TypeScript
+- ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
 - PostgreSQL
 
 ## Featured
@@ -63,7 +63,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - [Every Foursquare place](https://brandstetter.io/projects/foursquare/): 2013 · Private project. Somebody posted a 1 GB dataset of Foursquare places on Hacker News. I put all 336,792 of them on a single Google Map.
 - [Talk with a chatbot](https://brandstetter.io/projects/chatbot/): 2014 · Private project. Talk to a chatbot with your voice and hear it answer, using only what the browser offers.
 
-[More small and older projects](https://brandstetter.io/projects/#older)
+[All projects](https://brandstetter.io/projects/)
 
 ## Research and education
 
@@ -79,12 +79,12 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - 2025–26: **AI engineer, [Vendora](https://brandstetter.io/projects/vendora/) (YC W23)**. An AI that reads invoices and purchase orders, matches them with the products and updates the inventory. It knows that “3x6pc” means 18 bottles, and asks a person when a line is unclear.
 - 2023–25: **AI engineering consultant, self-employed**. For start-ups and companies. Head of engineering at [Howie](https://brandstetter.io/projects/howie/): an agent harness for the building industry, with an agentic search over terabytes of drawings. Evals for AI-written profile pages at [Distill](https://brandstetter.io/projects/distill/). Email automation for [Stiglechner](https://brandstetter.io/projects/stiglechner/): 20,000 emails a week, sorted by AI. I also set up and led the AI and tech team of an on-demand clothing company, and trained developers in AI-first development.
 - 2016–25: **Co-founder and CTO, [amy.app](https://brandstetter.io/projects/amy/)**. AI maths tutor. Grew the company to around 25 people across 5 continents. I was responsible for the architecture of all products, hired and mentored the tech team, and built a real-time question editor that handles 100,000+ items. I also cut the content build from 2 days to real time.
-- 2012–13: **Android and web developer, OpenResearch**. The Android app and [e-paper](https://brandstetter.io/projects/heute/) for Heute, one of Austria’s biggest newspapers, and a product comparison app for Geizhals.
+- 2012–13: **Android and web developer, OpenResearch**. The [Android app](https://brandstetter.io/projects/heute-app/) and [e-paper](https://brandstetter.io/projects/heute/) for Heute, one of Austria’s biggest newspapers, and a product comparison app for Geizhals.
 - 2010–11: **Project manager and chief developer, TagAPrice**. A [price comparison platform](https://brandstetter.io/projects/tagaprice/) filled by shoppers.
 - 2010–11: **Android developer, OpenResearch**. The app for [ÖAMTC](https://brandstetter.io/projects/oeamtc/), Austria’s biggest car club: it compares petrol prices, with my own map clustering for Android.
-- 2007: **Project manager and chief developer, A-K-D Wohnservice**. An [ERP system](https://brandstetter.io/projects/#anchor13) that replaced paper in a furniture company.
+- 2007: **Project manager and chief developer, A-K-D Wohnservice**. An [ERP system](https://brandstetter.io/projects/erp/) that replaced paper in a furniture company.
 - 2004–10: **Co-founder and chief developer, WERistIN**. A [local register](https://brandstetter.io/projects/weristin/) of companies and clubs, in cooperation with city councils and makers of tourist terminals.
-- 2003–10: **Web developer, self-employed**. Websites for small companies around Linz, on a content system I wrote myself. For one customer I generated 300 pages.
+- 2003–10: **Web developer, self-employed**. Websites for small companies around Linz, on a [content system](https://brandstetter.io/projects/cms/) I wrote myself. For one customer I generated 300 pages.
 
 ## Papers
 

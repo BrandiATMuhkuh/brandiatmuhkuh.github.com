@@ -35,16 +35,23 @@ This is Jürgen's personal website. Every page has a Markdown copy at the same a
 
 ## Optional
 
-- [All projects](https://brandstetter.io/projects/index.md): the overview, with the small and oldest projects in full
+- [All projects](https://brandstetter.io/projects/index.md): the overview
 - [Talk with a chatbot](https://brandstetter.io/projects/chatbot/index.md): Voice chat with a bot, using only what the browser offers.
+- [My own CMS](https://brandstetter.io/projects/cms/index.md): A content system for customer websites. I wrote it during my time in the army.
+- [ERP system for AKD-Wohnen](https://brandstetter.io/projects/erp/index.md): An in-house system for an interior design company, built between the army and university.
 - [Fetal Movements](https://brandstetter.io/projects/fetal/index.md): A belt that sends a baby’s kicks to a parent in another country.
 - [Fidgebot](https://brandstetter.io/projects/fidgebot/index.md): A robot that walks up to your desk and gets you to take a break. Microsoft Research.
 - [Every Foursquare place](https://brandstetter.io/projects/foursquare/index.md): 336,792 places on a single Google Map.
+- [GeoSearch](https://brandstetter.io/projects/geosearch/index.md): A crawler for maps instead of web pages, as a search engine for places.
+- [Heute App](https://brandstetter.io/projects/heute-app/index.md): The Android app of Austria’s biggest newspaper. I added the e-paper and looked after the app.
 - [Heute e-paper](https://brandstetter.io/projects/heute/index.md): An HTML5 reader for Austria’s biggest free newspaper, from when Flash was dying.
+- [High scalable CMS](https://brandstetter.io/projects/high-scalable-cms/index.md): One system for hundreds of websites. I was 17.
 - [ÖAMTC](https://brandstetter.io/projects/oeamtc/index.md): The Android app of Austria’s biggest car club, with live fuel prices nearby.
 - [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/index.md): Can a group of robots talk you into a wrong answer? My PhD experiments.
 - [Quarto](https://brandstetter.io/projects/quarto/index.md): A board game I couldn’t find in the shops, so I laser cut my own.
 - [Rehabilitation game](https://brandstetter.io/projects/rehab/index.md): A game for people who have lost an arm, built around how they feel. Master’s thesis.
+- [Samsung Smart TV app](https://brandstetter.io/projects/samsung-tv/index.md): Videos on TVs, phones, tablets and desktops with one responsive design. With Samsung Austria.
 - [SportMate](https://brandstetter.io/projects/sportmate/index.md): A wristband that shows whether your whole group has done enough sport this week.
 - [TagAPrice](https://brandstetter.io/projects/tagaprice/index.md): Grocery prices compared, with data entered by shoppers. Bachelor project.
+- [Twitter stock analyser](https://brandstetter.io/projects/twitter/index.md): Does good and bad news on Twitter match the stock market? An early experiment.
 - [WERistIN](https://brandstetter.io/projects/weristin/index.md): My first company: local business maps, on the web and on tourist terminals.

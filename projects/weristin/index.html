@@ -27,8 +27,10 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 @media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}
 .hero+.lead{position:relative;view-transition-name:lead;background:var(--bg);max-width:760px;margin-top:-92px;padding:28px 40px 0}.hero.phone:has(+.lead){padding-bottom:132px}
 @media(max-width:900px){.hero+.lead{background:none;max-width:680px;margin-top:-46px;padding:0}.hero+.lead h1{background:var(--bg);width:fit-content;max-width:88%;padding:14px 20px 0 0;box-shadow:-100px 0 0 var(--bg)}.hero.phone:has(+.lead){padding-bottom:78px}}
-:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
-.vid{position:absolute;z-index:1;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:rgba(20,23,22,.88);color:#fff;font-size:15px;line-height:1;font-weight:600;padding:7px 11px 7px 10px;border-radius:4px}</style>
+.im .wd{display:grid;place-items:center;height:100%;font-size:44px;font-weight:500;color:var(--dim)}article>h3{max-width:680px;margin:24px auto 10px}:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
+.vid{position:absolute;z-index:1;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:rgba(20,23,22,.88);color:#fff;font-size:15px;line-height:1;font-weight:600;padding:7px 11px 7px 10px;border-radius:4px}
+html{scroll-padding-top:90px}body header{position:sticky;top:-20px;z-index:5;background:var(--bg);padding-bottom:16px;margin-bottom:20px;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);view-transition-name:site-header}
+@supports(animation-timeline:scroll()){.sheet{overflow-x:clip}header:after{content:"";position:absolute;bottom:0;left:-100vmax;right:-100vmax;height:1px;background:var(--line);opacity:0;animation:edge linear both;animation-timeline:scroll();animation-range:0 60px}@keyframes edge{to{opacity:1}}}@media(max-width:560px){body header{top:-28px;padding-bottom:10px;margin-bottom:26px}}</style>
 </head>
 <body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="/projects/">Projects</a> <a href="/skills/">Skills</a> <a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
 <main><div class="hero " style="view-transition-name:weristin"><img src="/images/projects/screencapture-weristin-com-web.webp" width="1300" height="624" alt="WERistIN"></div><div class="lead"><h1>WERistIN</h1><p class="abs">My first company: local business maps, on the web and on tourist terminals.</p></div>
@@ -44,6 +46,17 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 <li>JSON as communication protocol</li>
 <li>PHP in the backend</li>
 <li>MySQL for data storage</li>
+</ul>
+<h2>The first version</h2>
+<p>WERistIN is a local advertising service. It is divided into a web version and a stand alone version. The stand alone version is integrated into tourist-terminals which are sold in many cities is Austria.</p>
+<p>WERistIN was the start of my first company I founded with my brother and this wife. The system itself builds on the &ldquo;High scalable CMS&rdquo; I created for a customer but we used a different business model. Our business model was built on reciprocity and pro accounts. Community like a football club could get access to our system for free but they had to make advertisement for us. And companies had to pay via pro account.</p>
+<p><strong>My Job:</strong> Lead Developer, Project Manager, Sale <br />
+<strong>Team Members:</strong> 3 <br />
+<strong>My Age:</strong> 18-20 <br /></p>
+<h3>Technologies Used</h3>
+<ul>
+<li>PHP as frontend and backend</li>
+<li>MySQL as data storage</li>
 </ul>
 </article><div class="next"><h2>Next project</h2><ul class="cards" style="display:block">
 <li><a href="/projects/peer-pressure/"><div class="im " style="view-transition-name:peer-pressure"><img src="/images/projects/DSC_4179-web.webp" width="965" height="646" alt="" loading=lazy></div><div class="tx"><h3>Robot peer pressure</h3><p>Can a group of robots talk you into a wrong answer? My PhD experiments.</p></div></a></li></ul></div>
