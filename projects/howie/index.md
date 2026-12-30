@@ -10,9 +10,11 @@ url: https://brandstetter.io/projects/howie/
 
 An AI brain for construction and real estate data. I was head of engineering.
 
+**TL;DR:** Architects can’t find things in their own archives. I led engineering and built the system that indexes hundreds of thousands of files, drawings included, so that people can simply ask.
+
 [Howie](https://howie.systems/) is a start-up from Vienna, founded in 2024 by the architect Ewa Lenart. Architecture and construction firms have decades of knowledge in drawings, reports, photos and emails, but nobody can find it again. Howie connects those files, so that people can simply ask.
 
-I was head of engineering and built the agent harness: the part that lets an AI search a company’s files, read what it finds and answer.
+I was head of engineering and built the agent harness: the part that lets an AI search a company’s files, read what it finds and answer. I also hired and trained the team.
 
 [Video: Meet Howie and Ewa Lenart](https://www.youtube.com/watch?v=gF7QJ5dpdfM)
 
@@ -22,13 +24,13 @@ Ewa Lenart talks to Trending Topics about Howie and its first investment.
 
 - An agentic search over terabytes of confidential drawings and PDFs.
 - Half a million embeddings, made with a vision embedding model. It looks at the page itself, because a drawing says little as plain text.
-- The import of whole file servers, for many customers side by side.
+- The import from Google Drive, SharePoint and the file servers in the office, for many customers side by side.
 
 ## What was hard
 
 **Access rights.** Not everyone in a company may see every file, so the search has to respect the rights of each employee. One customer had 200,000 files on SharePoint and another million on a file server. It took about a week to sync them all.
 
-**Size.** A PDF can have 2,000 pages, some of them in A0. A presentation can have 4 GB.
+**Size.** A PDF can have 2,000 pages, some of them in A0. A presentation can have 4 GB, with videos inside, and the usual converters sometimes crashed. So I cut big files into small pieces, such as single slides, and processed each piece on its own. I call it “infinite or zero”: the processing scales up when a lot of files come in, and back down when they’re done.
 
 **Secrecy.** Some projects are secret, so architecture studios want the system in their own private cloud.
 
@@ -41,7 +43,7 @@ Ewa Lenart talks to Trending Topics about Howie and its first investment.
 
 - TypeScript and Next.js
 - [Supabase](https://supabase.com/) (PostgreSQL) with [pgvector](https://github.com/pgvector/pgvector) for the search
-- A vision embedding model
+- Cohere Embed v4 as vision embedding model
 - [Vercel AI SDK](https://ai-sdk.dev/) and [Mastra](https://mastra.ai) for the agents
 - Azure OpenAI
 

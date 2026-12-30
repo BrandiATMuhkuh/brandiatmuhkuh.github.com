@@ -27,8 +27,18 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 - [Translucent](https://brandstetter.io/projects/translucent/): 2026–now · CTO. I moved the tech team to AI tools and an agent factory, and built the AI agent for the customers. It does more than 20 accounting tasks with 60–70 tools, and a person approves before it writes anything.
 - [Callgeist](https://brandstetter.io/projects/callgeist/): 2026 · Private project. An app you make in one AI assistant usually stays there. Callgeist stores it, so you can open it in Claude, ChatGPT, Codex, Cursor or VS Code. You add one MCP link, and the app can use the tools of all your other servers. Open source.
-- [Vendora](https://brandstetter.io/projects/vendora/): 2025–26 · AI engineer. Every delivery to a supermarket comes with an invoice that somebody has to type in. I built an AI that reads it, matches each line with the right product and updates the inventory. It knows that “3x6pc” means 18 bottles, and asks a person when a line is unclear.
+- [Vendora](https://brandstetter.io/projects/vendora/): 2025–26 · AI engineer. Every delivery to a supermarket comes with an invoice that somebody has to type in. I built a large part of the inventory system, and an AI that reads the invoice and matches each line with the right product. It knows that “3x6pc” means 18 bottles, and asks a person when a line is unclear.
 - [Howie Systems](https://brandstetter.io/projects/howie/): 2025–26 · Head of Engineering. Architects have decades of knowledge in drawings, reports and emails, but nobody can find it again. I built the agent harness that searches terabytes of files and answers questions, with half a million embeddings from a vision model.
+
+## How I lead
+
+> “Complain up, explain down.”
+
+If something bothers the team, I want to hear it, and I take it to the people who can change it. If there’s a decision, I explain the reasons. I don’t complain about it to the team.
+
+> “Don’t take the monkey.”
+
+A problem belongs to the engineer who works on it. I coach and help, but I don’t take the work away. That’s how people grow.
 
 ## More work
 

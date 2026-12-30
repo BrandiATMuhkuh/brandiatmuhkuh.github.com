@@ -10,6 +10,8 @@ url: https://brandstetter.io/projects/translucent/
 
 AI agents that do the month-end close for finance teams on Xero and QuickBooks.
 
+**TL;DR:** Accountants lose hours to copying numbers and checking invoices. I built the agent platform that does this work in Xero and QuickBooks. It asks when it isn’t sure, and a person approves the result. I also moved the tech team to AI.
+
 Translucent began in 2022 as accounting software for businesses with more than one entity. More than 15,000 businesses have used it. I’ve been the CTO since March 2026.
 
 My job has two parts: change how the tech team works, and build an AI agent for the customers.
@@ -20,7 +22,7 @@ I moved the team to AI tools. Coding agents do much of the work in parallel, in 
 
 ## An AI agent for the customers
 
-The agent and its harness are built on [Mastra](https://mastra.ai), an open-source TypeScript framework. I had followed Mastra since its launch on Hacker News and suggested it for Translucent.
+The agent and its harness are built on [Mastra](https://mastra.ai), an open-source TypeScript framework. I had followed Mastra since its launch on Hacker News and suggested it for Translucent. Some of what we needed wasn’t ready yet, so I filed issues, built workarounds and talked directly with their team.
 
 [Video: VAT return review in Translucent](https://www.youtube.com/watch?v=uiZDvPLVdrU)
 
@@ -39,6 +41,20 @@ In this live workshop from November 2026, Translucent’s CEO Deane Barton and I
 - **Artifacts.** The agent makes files and small apps that people can keep and use.
 - **MCP.** An MCP server opens the tools to Claude and other AI clients.
 - **Evals.** They check every model and prompt change before it goes live.
+
+## From an hour to a few minutes
+
+The first version was mostly written instructions for the agent. It found real problems, such as invoices that were booked twice. But it was slow, and the results weren’t repeatable enough for accounting. So we gave the agent less to decide:
+
+- **Data first.** Every invoice is turned into clean data, line by line, that the agent can query with SQL.
+- **Code** decides where there’s a clear rule.
+- **A decision model** picks where there’s a fixed list of options.
+- **The agent** gets the cases that need judgment. A laptop is equipment, unless you sell laptops.
+- **The accountant** answers what’s still unclear, and the system remembers it for next time.
+
+A typical run went from about an hour to one or two minutes.
+
+To make it better, I let coding agents test and improve the accounting agent overnight, with invoices my colleagues had already solved. Some of them stay hidden, so the agents can’t just learn the answers.
 
 As I say in [Mastra’s case study about Translucent](https://mastra.ai/customers/translucent): “The agent does the judgment, but it doesn’t do the mathematics.” The case study tells the full story.
 

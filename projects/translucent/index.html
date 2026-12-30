@@ -24,7 +24,7 @@ section{margin-top:64px}h2{font-size:23px;font-weight:700;line-height:1.2;margin
 @media(max-width:860px){.intro{grid-template-columns:1fr;gap:20px;margin-top:0}.cards{grid-template-columns:1fr 1fr}.help{grid-template-columns:1fr;gap:20px}}@media(max-width:560px){header,main{padding-left:20px;padding-right:20px}.cards{grid-template-columns:1fr}.banner img{aspect-ratio:1.6}h1{font-size:30px}section{margin-top:60px}}
 .home .what h2{display:none}header{align-items:center;position:relative}header nav{display:contents}header nav a:first-child{color:var(--dim);margin-right:0}header nav a:first-child:hover{color:var(--ac)}.what{margin-top:0}figure{margin:0}
 footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
-@media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
+@media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}article>p.tldr{background:var(--tile);border-radius:6px;padding:18px 22px;margin-bottom:28px}:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
 .vid{position:absolute;z-index:1;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:rgba(20,23,22,.88);color:#fff;font-size:15px;line-height:1;font-weight:600;padding:7px 11px 7px 10px;border-radius:4px}
 html{scroll-padding-top:90px}body header{position:sticky;top:-20px;z-index:5;background:var(--bg);padding-bottom:16px;margin-bottom:20px;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);view-transition-name:site-header}
 @supports(animation-timeline:scroll()){.sheet{overflow-x:clip}header:after{content:"";position:absolute;bottom:0;left:-100vmax;right:-100vmax;height:1px;background:var(--line);opacity:0;animation:edge linear both;animation-timeline:scroll();animation-range:0 60px}@keyframes edge{to{opacity:1}}}@media(max-width:560px){body header{top:-28px;padding-bottom:10px;margin-bottom:26px}}</style>
@@ -32,12 +32,13 @@ html{scroll-padding-top:90px}body header{position:sticky;top:-20px;z-index:5;bac
 <body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="/projects/">Projects</a> <a href="/skills/">Skills</a> <a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
 <main><div class="hero " style="view-transition-name:translucent"><img src="/images/projects/site-translucent-web.webp" width="1600" height="1067" alt="Translucent website"></div><div class="lead"><h1>Translucent</h1><p class="abs">AI agents that do the month-end close for finance teams on Xero and QuickBooks.</p></div>
 <article>
+<p class="tldr"><b>TL;DR:</b> Accountants lose hours to copying numbers and checking invoices. I built the agent platform that does this work in Xero and QuickBooks. It asks when it isn’t sure, and a person approves the result. I also moved the tech team to AI.</p>
 <p>Translucent began in 2022 as accounting software for businesses with more than one entity. More than 15,000 businesses have used it. I’ve been the CTO since March 2026.</p>
 <p>My job has two parts: change how the tech team works, and build an AI agent for the customers.</p>
 <h2>A tech team that works with AI</h2>
 <p>I moved the team to AI tools. Coding agents do much of the work in parallel, in an agent factory, and the engineers steer and review.</p>
 <h2>An AI agent for the customers</h2>
-<p>The agent and its harness are built on <a href="https://mastra.ai">Mastra</a>, an open-source TypeScript framework. I had followed Mastra since its launch on Hacker News and suggested it for Translucent.</p>
+<p>The agent and its harness are built on <a href="https://mastra.ai">Mastra</a>, an open-source TypeScript framework. I had followed Mastra since its launch on Hacker News and suggested it for Translucent. Some of what we needed wasn’t ready yet, so I filed issues, built workarounds and talked directly with their team.</p>
 <iframe src="https://www.youtube-nocookie.com/embed/uiZDvPLVdrU?rel=0" title="Video: VAT return review in Translucent" loading="lazy" allowfullscreen></iframe>
 <p>A short demo (79 seconds): the agent reviews a UK VAT return from Xero and groups its findings by what to do next. Nothing changes in Xero until a person approves it.</p>
 <iframe src="https://www.youtube-nocookie.com/embed/8SkQpFqIPIQ?rel=0" title="Video: Building a Custom Factory in Mastra" loading="lazy" allowfullscreen></iframe>
@@ -52,6 +53,17 @@ html{scroll-padding-top:90px}body header{position:sticky;top:-20px;z-index:5;bac
 <li><b>MCP.</b> An MCP server opens the tools to Claude and other AI clients.</li>
 <li><b>Evals.</b> They check every model and prompt change before it goes live.</li>
 </ul>
+<h2>From an hour to a few minutes</h2>
+<p>The first version was mostly written instructions for the agent. It found real problems, such as invoices that were booked twice. But it was slow, and the results weren’t repeatable enough for accounting. So we gave the agent less to decide:</p>
+<ul>
+<li><b>Data first.</b> Every invoice is turned into clean data, line by line, that the agent can query with SQL.</li>
+<li><b>Code</b> decides where there’s a clear rule.</li>
+<li><b>A decision model</b> picks where there’s a fixed list of options.</li>
+<li><b>The agent</b> gets the cases that need judgment. A laptop is equipment, unless you sell laptops.</li>
+<li><b>The accountant</b> answers what’s still unclear, and the system remembers it for next time.</li>
+</ul>
+<p>A typical run went from about an hour to one or two minutes.</p>
+<p>To make it better, I let coding agents test and improve the accounting agent overnight, with invoices my colleagues had already solved. Some of them stay hidden, so the agents can’t just learn the answers.</p>
 <p>As I say in <a href="https://mastra.ai/customers/translucent">Mastra’s case study about Translucent</a>: “The agent does the judgment, but it doesn’t do the mathematics.” The case study tells the full story.</p>
 <h2>Tech experiment: an agent that sees the page</h2>
 <p>It annoys me a bit that the agents on most websites have no idea what I see on the page. They usually can’t move around it or open the settings either. That’s exactly what I expect from them, so I made this demo to show how it could look.</p>
