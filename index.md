@@ -16,15 +16,12 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. I’m a Mastra expert: [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
 
-## Research and education
-
 - ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
 - ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
 - ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
-- ![HIT Lab NZ](https://brandstetter.io/images/frontpage/hitlab-nz-logo-web.webp)
-- ![TU Wien](https://brandstetter.io/images/frontpage/tu-wien-web.webp)
-- ![University of Copenhagen](https://brandstetter.io/images/frontpage/copenhagen-web.webp)
-- ![John Templeton Foundation](https://brandstetter.io/images/frontpage/primary_logo_RGB-web.webp)
+- Mastra
+- TypeScript
+- PostgreSQL
 
 ## Featured
 
@@ -43,6 +40,14 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - [WERistIN](https://brandstetter.io/projects/weristin/): 2004–10 · Co-founder and lead developer. My first company: a local register of companies and clubs, on the web and on tourist terminals in many Austrian cities. The second version was a map for touchscreens.
 
 ## Academic
+
+- ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
+- ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
+- ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
+- ![HIT Lab NZ](https://brandstetter.io/images/frontpage/hitlab-nz-logo-web.webp)
+- ![TU Wien](https://brandstetter.io/images/frontpage/tu-wien-web.webp)
+- ![University of Copenhagen](https://brandstetter.io/images/frontpage/copenhagen-web.webp)
+- ![John Templeton Foundation](https://brandstetter.io/images/frontpage/primary_logo_RGB-web.webp)
 
 - [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/): 2013–16 · PhD, HIT Lab NZ. Can a group of robots talk you into a wrong answer? I repeated the famous Asch conformity experiment with robots instead of people.
 - [Fidgebot](https://brandstetter.io/projects/fidgebot/): 2014 · Microsoft Research. A robot that walks up to your desk and asks if you want to take a short break. If you say yes, you exercise together. Sometimes it’s the chicken dance.
