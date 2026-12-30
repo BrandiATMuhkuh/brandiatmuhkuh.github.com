@@ -44,7 +44,7 @@ In this live workshop from November 2026, Translucent’s CEO Deane Barton and I
 
 ## From an hour to a few minutes
 
-The first version was mostly written instructions for the agent. It found real problems, such as invoices that were booked twice. But it was slow, and the results weren’t repeatable enough for accounting. So we gave the agent less to decide:
+The first version of the agent was mostly written instructions. It found real problems, such as invoices that were booked twice. But it was slow, and the results weren’t repeatable enough for accounting. So we gave the agent less to decide:
 
 - **Data first.** Every invoice is turned into clean data, line by line, that the agent can query with SQL.
 - **Code** decides where there’s a clear rule.

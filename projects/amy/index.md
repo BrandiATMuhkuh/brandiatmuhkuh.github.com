@@ -40,13 +40,13 @@ We started in 2016 in the Flux accelerator in Auckland and grew to around 25 peo
 
 In 2020, Open Polytechnic brought Amy into New Zealand classrooms.
 
-In the end we couldn’t raise more money and closed the company. The tutor is still online.
+In the end we couldn’t raise more money. In 2023 we switched Amy off. The website is still online.
 
 **Project Link:** <https://www.amy.app/>\
 **Company:** amy.app\
 **My Job:** Co-founder and CTO\
 **Team Members:** around 25\
-**My Age:** 29-38
+**My Age:** 29-37
 
 ## Technologies Used
 
