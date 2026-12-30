@@ -31,6 +31,8 @@ This is Jürgen's personal website. Every page has a Markdown copy at the same a
 - [Agents that see and drive the page](https://www.youtube.com/watch?v=ZX4-PpPqBqM): video, 2:25 minutes, a tech experiment in the Translucent app
 - [Mastra workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ): video, Building a Custom Factory in Mastra
 - [GitHub](https://github.com/BrandiATMuhkuh)
+- [PhD thesis](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf): PDF, 232 pages, The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues
+- [Google Scholar](https://scholar.google.com/citations?user=eTUW13oAAAAJ)
 - [LinkedIn](https://www.linkedin.com/in/j-brandstetter)
 
 ## Optional

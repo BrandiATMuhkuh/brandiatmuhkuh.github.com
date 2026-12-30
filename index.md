@@ -67,7 +67,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 ## Research and education
 
-- 2013–16: **PhD, Human Interface Technology**. University of Canterbury and HIT Lab NZ, with the University of Oxford. Thesis: The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues. Part of [Wordovators](http://www.wordovators.org/), a research project led by Oxford, and before that by Northwestern University, and funded by the John Templeton Foundation.
+- 2013–16: **PhD, Human Interface Technology**. University of Canterbury and HIT Lab NZ, with the University of Oxford. Thesis: [The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf), [defended in May 2017](https://www.bartneck.de/2017/05/05/jurgen-brandstetter-defended-his-phd-today/). Part of [Wordovators](http://www.wordovators.org/), a research project led by Oxford, and before that by Northwestern University, and funded by the John Templeton Foundation.
 - 2014: **Visiting researcher, Microsoft Research**. FUSE Labs, New York. I built a robot that gets office workers to [stand up and move](https://brandstetter.io/projects/fidgebot/).
 - 2011–12: **MSc, Media Informatics**. TU Wien and University of Copenhagen. Thesis: Positive Impact Games as a Contribution to [Movement Rehabilitation](https://brandstetter.io/projects/rehab/).
 - 2007–11: **BSc, Media Informatics**. TU Wien. Thesis: Applications for GPS on a Smartphone.
@@ -88,13 +88,18 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 ## Papers
 
-- 2016 [Can a Robot Bribe a Human?](https://brandstetter.io/papers/can_robots_bribe.pdf) HRI
+- 2017 [The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf) PhD thesis
+- 2017: [Robots Will Dominate the Use of Our Language](https://doi.org/10.1177/1059712317731606) Adaptive Behavior
+- 2017: [Persistent Lexical Entrainment in HRI](https://doi.org/10.1145/2909824.3020257) HRI
+- 2016: [Can a Robot Bribe a Human?](https://brandstetter.io/papers/can_robots_bribe.pdf) HRI
 - 2015: [Reciprocity in Human-Robot Interaction](https://brandstetter.io/papers/Receiprocity_in_HRI.pdf) Int. J. of Social Robotics
 - 2015: [Fidgebot: Working Out while Working](https://brandstetter.io/papers/Fidgebot_Working_Out_while_Working.pdf) HRI
 - 2015: [Making HRI Accessible to Everyone Through Online Videos](https://brandstetter.io/papers/Making_HRI_Accessible_to_Everyone_Through_Online_Videos_A_proposal_for_a_%CE%BC_MOOC_in_Human_Robot_Interaction.pdf) HRI
 - 2015: [Participants Conform to Humans but Not to Humanoid Robots](http://dx.doi.org/10.1177/0261927X15584682) J. of Language & Social Psychology
 - 2014: [Participants Converge to Humans but Not to Humanoid Robots](https://brandstetter.io/papers/Participants_converge_to_humans_but_not_to_humanoid_robots_in_an_English_past_tense_formation_task.pdf) Language and Society
 - 2014: [A Peer Pressure Experiment with Robots](https://brandstetter.io/papers/A_peer_pressure_experiment_Recreation_of_the_Asch_conformity_experiment_with_robots.pdf) IROS
+
+[All papers on Google Scholar](https://scholar.google.com/citations?user=eTUW13oAAAAJ)
 
 ## Press
 

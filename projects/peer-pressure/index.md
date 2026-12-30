@@ -28,3 +28,6 @@ During my PhD at the [HITLabNZ](http://www.hitlabnz.org/index.php?option=com_jre
 
 - [A peer pressure experiment: Recreation of the Asch conformity experiment with robots](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6942730&tag=1)
 - [Participants converge to humans but not to humanoid robots in an English past tense formation task](http://www.hitlabnz.org/index.php/people?view=publication&task=show&id=1588)
+- [The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf) (my PhD thesis)
+- [Robots Will Dominate the Use of Our Language](https://doi.org/10.1177/1059712317731606)
+- [Persistent Lexical Entrainment in HRI](https://doi.org/10.1145/2909824.3020257)
