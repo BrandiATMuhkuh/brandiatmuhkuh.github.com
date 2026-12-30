@@ -16,6 +16,16 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. I’m a Mastra expert: [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
 
+## Research and education
+
+- ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
+- ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
+- ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
+- ![HIT Lab NZ](https://brandstetter.io/images/frontpage/hitlab-nz-logo-web.webp)
+- ![TU Wien](https://brandstetter.io/images/frontpage/tu-wien-web.webp)
+- ![University of Copenhagen](https://brandstetter.io/images/frontpage/copenhagen-web.webp)
+- ![John Templeton Foundation](https://brandstetter.io/images/frontpage/primary_logo_RGB-web.webp)
+
 ## Featured
 
 - [Translucent](https://brandstetter.io/projects/translucent/): 2026–now · CTO. I moved the tech team to AI tools and an agent factory, and built the AI agent for the customers. It does more than 20 accounting tasks with 60–70 tools, and a person approves before it writes anything.
@@ -25,16 +35,6 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 ## More work
 
-- Mastra
-- Claude
-- OpenAI
-- MCP
-- TypeScript
-- React
-- PostgreSQL
-- Kubernetes
-- [All skills](https://brandstetter.io/skills/)
-
 - [Distill](https://brandstetter.io/projects/distill/): 2024 · AI engineer (consultant). Distill used AI to write profiles of people and companies. If you improve the prompt for one profile, others can quietly get worse. I built the eval system that notices.
 - [Stiglechner](https://brandstetter.io/projects/stiglechner/): 2024 · AI engineer (consultant). A petrol station operator in Linz got 20,000 emails a week, all in one stream. I built an automation that reads and sorts them, so each person in support could work on one type.
 - [amy.app](https://brandstetter.io/projects/amy/): 2016–25 · Co-founder and CTO. An AI maths tutor, from before AI was cool. When a student makes a mistake, Amy looks for the reason and teaches the missing piece. We grew to around 25 people across 5 continents.
@@ -43,14 +43,6 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - [WERistIN](https://brandstetter.io/projects/weristin/): 2004–10 · Co-founder and lead developer. My first company: a local register of companies and clubs, on the web and on tourist terminals in many Austrian cities. The second version was a map for touchscreens.
 
 ## Academic
-
-- ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
-- ![Microsoft Research](https://brandstetter.io/images/frontpage/microsoft-research-web.webp)
-- ![University of Canterbury](https://brandstetter.io/images/frontpage/uclogo-web.webp)
-- ![HIT Lab NZ](https://brandstetter.io/images/frontpage/hitlab-nz-logo-web.webp)
-- ![TU Wien](https://brandstetter.io/images/frontpage/tu-wien-web.webp)
-- ![University of Copenhagen](https://brandstetter.io/images/frontpage/copenhagen-web.webp)
-- ![John Templeton Foundation](https://brandstetter.io/images/frontpage/primary_logo_RGB-web.webp)
 
 - [Robot peer pressure](https://brandstetter.io/projects/peer-pressure/): 2013–16 · PhD, HIT Lab NZ. Can a group of robots talk you into a wrong answer? I repeated the famous Asch conformity experiment with robots instead of people.
 - [Fidgebot](https://brandstetter.io/projects/fidgebot/): 2014 · Microsoft Research. A robot that walks up to your desk and asks if you want to take a short break. If you say yes, you exercise together. Sometimes it’s the chicken dance.
