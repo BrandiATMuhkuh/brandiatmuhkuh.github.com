@@ -22,6 +22,10 @@ I moved the team to AI tools. Coding agents do much of the work in parallel, in 
 
 The agent and its harness are built on [Mastra](https://mastra.ai), an open-source TypeScript framework. I had followed Mastra since its launch on Hacker News and suggested it for Translucent.
 
+[Video: VAT return review in Translucent](https://www.youtube.com/watch?v=uiZDvPLVdrU)
+
+A short demo (79 seconds): the agent reviews a UK VAT return from Xero and groups its findings by what to do next. Nothing changes in Xero until a person approves it.
+
 [Video: Building a Custom Factory in Mastra](https://www.youtube.com/watch?v=8SkQpFqIPIQ)
 
 In this live workshop from November 2026, Translucent’s CEO Deane Barton and I show how it works: a VAT return review, and payroll journals that an accountant approves.
