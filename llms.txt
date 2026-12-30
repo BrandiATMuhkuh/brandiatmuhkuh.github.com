@@ -28,6 +28,7 @@ This is Jürgen's personal website. Every page has a Markdown copy at the same a
 
 - [Mastra case study](https://mastra.ai/customers/translucent): how Translucent built its accounting agent
 - [VAT return review demo](https://www.youtube.com/watch?v=uiZDvPLVdrU): video, 79 seconds, the Translucent agent reviews a UK VAT return
+- [Agents that see and drive the page](https://www.youtube.com/watch?v=ZX4-PpPqBqM): video, 2:25 minutes, a tech experiment in the Translucent app
 - [Mastra workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ): video, Building a Custom Factory in Mastra
 - [GitHub](https://github.com/BrandiATMuhkuh)
 - [LinkedIn](https://www.linkedin.com/in/j-brandstetter)

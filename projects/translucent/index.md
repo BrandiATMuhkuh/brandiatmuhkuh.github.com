@@ -42,6 +42,14 @@ In this live workshop from November 2026, Translucent’s CEO Deane Barton and I
 
 As I say in [Mastra’s case study about Translucent](https://mastra.ai/customers/translucent): “The agent does the judgment, but it doesn’t do the mathematics.” The case study tells the full story.
 
+## Tech experiment: an agent that sees the page
+
+It annoys me a bit that the agents on most websites have no idea what I see on the page. They usually can’t move around it or open the settings either. That’s exactly what I expect from them, so I made this demo to show how it could look.
+
+[Video: Agents that see and drive the page](https://www.youtube.com/watch?v=ZX4-PpPqBqM)
+
+The agent knows what you see and do in the app, takes you to the right page and helps you find things like settings. It’s a tech demo.
+
 **Project Link:** <https://www.translucent.io/>\
 **Company:** Translucent\
 **My Job:** CTO\
