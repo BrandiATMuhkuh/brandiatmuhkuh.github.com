@@ -27,7 +27,8 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 @media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}
 .hero+.lead{position:relative;view-transition-name:lead;background:var(--bg);max-width:760px;margin-top:-92px;padding:28px 40px 0}.hero.phone:has(+.lead){padding-bottom:132px}
 @media(max-width:900px){.hero+.lead{background:none;max-width:680px;margin-top:-46px;padding:0}.hero+.lead h1{background:var(--bg);width:fit-content;max-width:88%;padding:14px 20px 0 0;box-shadow:-100px 0 0 var(--bg)}.hero.phone:has(+.lead){padding-bottom:78px}}
-</style>
+:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
+.vid{position:absolute;z-index:1;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:rgba(20,23,22,.88);color:#fff;font-size:15px;line-height:1;font-weight:600;padding:7px 11px 7px 10px;border-radius:4px}</style>
 </head>
 <body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="/projects/">Projects</a> <a href="/skills/">Skills</a> <a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
 <main><div class="hero " style="view-transition-name:peer-pressure"><img src="/images/projects/DSC_4179-web.webp" width="965" height="646" alt="Robot peer pressure"></div><div class="lead"><h1>Robot peer pressure</h1><p class="abs">Can a group of robots talk you into a wrong answer? My PhD experiments.</p></div>
@@ -50,6 +51,6 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 <li><a href="http://www.hitlabnz.org/index.php/people?view=publication&amp;task=show&amp;id=1588">Participants converge to humans but not to humanoid robots in an English past tense formation task</a></li>
 </ul>
 </article><div class="next"><h2>Next project</h2><ul class="cards" style="display:block">
-<li><a href="/projects/fidgebot/"><div class="im " style="view-transition-name:fidgebot"><img src="/images/projects/fidgebot2-web.webp" width="500" height="281" alt="" loading=lazy></div><div class="tx"><h3>Fidgebot</h3><p>A robot that walks up to your desk and gets you to take a break. Microsoft Research.</p></div></a></li></ul></div>
+<li><a href="/projects/fidgebot/"><div class="im " style="view-transition-name:fidgebot"><img src="/images/projects/fidgebot2-web.webp" width="500" height="281" alt="" loading=lazy><span class="vid"><svg viewBox="0 0 10 12" width="10" height="12" fill="currentColor" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg>Video</span></div><div class="tx"><h3>Fidgebot</h3><p>A robot that walks up to your desk and gets you to take a break. Microsoft Research.</p></div></a></li></ul></div>
 </main></div>
 </body></html>

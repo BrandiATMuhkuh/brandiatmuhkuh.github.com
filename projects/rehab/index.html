@@ -27,7 +27,8 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 @media(max-width:560px){footer{padding:0 20px 32px}header{font-size:16px;gap:2px 10px}header nav{display:flex!important;flex-basis:100%;justify-content:space-between}header .name{flex-basis:100%;line-height:34px;font-size:17px}}
 .hero+.lead{position:relative;view-transition-name:lead;background:var(--bg);max-width:760px;margin-top:-92px;padding:28px 40px 0}.hero.phone:has(+.lead){padding-bottom:132px}
 @media(max-width:900px){.hero+.lead{background:none;max-width:680px;margin-top:-46px;padding:0}.hero+.lead h1{background:var(--bg);width:fit-content;max-width:88%;padding:14px 20px 0 0;box-shadow:-100px 0 0 var(--bg)}.hero.phone:has(+.lead){padding-bottom:78px}}
-</style>
+:root{--edge:rgba(0,0,0,.15)}@media(prefers-color-scheme:dark){:root{--edge:rgba(255,255,255,.18)}}.im,.hero{position:relative;border-radius:6px;overflow:hidden}.banner img{border-radius:6px}.im:after,.hero:after{content:"";position:absolute;inset:0;border:1px solid var(--edge);border-radius:inherit;pointer-events:none}
+.vid{position:absolute;z-index:1;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:rgba(20,23,22,.88);color:#fff;font-size:15px;line-height:1;font-weight:600;padding:7px 11px 7px 10px;border-radius:4px}</style>
 </head>
 <body class="page"><div class="sheet"><header><a class="name" href="/">Jürgen Brandstetter, PhD</a><nav><a href="/projects/">Projects</a> <a href="/skills/">Skills</a> <a href="mailto:j@brandstetter.io">Email</a> <a href="/Resume_Brandstetter_Jurgen.pdf">Résumé</a> <a href="https://github.com/BrandiATMuhkuh">GitHub</a> <a href="https://linkedin.com/in/j-brandstetter">LinkedIn</a></nav></header>
 <main><div class="hero " style="view-transition-name:rehab"><img src="/images/projects/finalMapSituation-web.webp" width="1024" height="401" alt="Rehabilitation game"></div><div class="lead"><h1>Rehabilitation game</h1><p class="abs">A game for people who have lost an arm, built around how they feel. Master’s thesis.</p></div>
@@ -57,6 +58,6 @@ footer{max-width:1160px;margin:80px auto 0;padding:0 32px 40px;color:var(--dim)}
 <li><a href="http://studierstube.icg.tugraz.at/opentracker/">Open Tracker</a> was used as tracking hardware</li>
 </ul>
 </article><div class="next"><h2>Next project</h2><ul class="cards" style="display:block">
-<li><a href="/projects/sportmate/"><div class="im phone" style="view-transition-name:sportmate"><img src="/images/projects/prore3-web.webp" width="600" height="1067" alt="" loading=lazy></div><div class="tx"><h3>SportMate</h3><p>A wristband that shows whether your whole group has done enough sport this week.</p></div></a></li></ul></div>
+<li><a href="/projects/sportmate/"><div class="im phone" style="view-transition-name:sportmate"><img src="/images/projects/prore3-web.webp" width="600" height="1067" alt="" loading=lazy><span class="vid"><svg viewBox="0 0 10 12" width="10" height="12" fill="currentColor" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg>Video</span></div><div class="tx"><h3>SportMate</h3><p>A wristband that shows whether your whole group has done enough sport this week.</p></div></a></li></ul></div>
 </main></div>
 </body></html>
