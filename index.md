@@ -69,7 +69,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 
 - 2013–16: **PhD, Human Interface Technology**. University of Canterbury and HIT Lab NZ, with the University of Oxford. Thesis: [The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf), [defended in May 2017](https://www.bartneck.de/2017/05/05/jurgen-brandstetter-defended-his-phd-today/). Part of [Wordovators](http://www.wordovators.org/), a research project led by Oxford, and before that by Northwestern University, and funded by the John Templeton Foundation.
 - 2014: **Visiting researcher, Microsoft Research**. FUSE Labs, New York. I built a robot that gets office workers to [stand up and move](https://brandstetter.io/projects/fidgebot/).
-- 2011–12: **MSc, Media Informatics**. TU Wien and University of Copenhagen. Thesis: Positive Impact Games as a Contribution to [Movement Rehabilitation](https://brandstetter.io/projects/rehab/).
+- 2011–12: **MSc, Media Informatics**. TU Wien and University of Copenhagen. Thesis: [Positive Impact Game as a Contribution to Movement Rehabilitation](https://repositum.tuwien.at/bitstream/20.500.12708/9519/2/Brandstetter%20Juergen%20-%202013%20-%20Positive%20impact%20game%20as%20a%20contribution%20to%20movement...pdf), with [the game I built for it](https://brandstetter.io/projects/rehab/).
 - 2007–11: **BSc, Media Informatics**. TU Wien. Thesis: Applications for GPS on a Smartphone.
 - 2001–06: **Electronics and Computer Science**. HTBLA Steyr, Austria.
 
@@ -98,6 +98,7 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - 2015: [Participants Conform to Humans but Not to Humanoid Robots](http://dx.doi.org/10.1177/0261927X15584682) J. of Language & Social Psychology
 - 2014: [Participants Converge to Humans but Not to Humanoid Robots](https://brandstetter.io/papers/Participants_converge_to_humans_but_not_to_humanoid_robots_in_an_English_past_tense_formation_task.pdf) Language and Society
 - 2014: [A Peer Pressure Experiment with Robots](https://brandstetter.io/papers/A_peer_pressure_experiment_Recreation_of_the_Asch_conformity_experiment_with_robots.pdf) IROS
+- 2013: [Positive Impact Game as a Contribution to Movement Rehabilitation](https://repositum.tuwien.at/bitstream/20.500.12708/9519/2/Brandstetter%20Juergen%20-%202013%20-%20Positive%20impact%20game%20as%20a%20contribution%20to%20movement...pdf) Master’s thesis
 
 [All papers on Google Scholar](https://scholar.google.com/citations?user=eTUW13oAAAAJ)
 

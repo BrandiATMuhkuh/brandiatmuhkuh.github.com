@@ -32,6 +32,7 @@ This is Jürgen's personal website. Every page has a Markdown copy at the same a
 - [Mastra workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ): video, Building a Custom Factory in Mastra
 - [GitHub](https://github.com/BrandiATMuhkuh)
 - [PhD thesis](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf): PDF, 232 pages, The Power of Robot Groups with a Focus on Persuasive and Linguistic Cues
+- [Master's thesis](https://repositum.tuwien.at/bitstream/20.500.12708/9519/2/Brandstetter%20Juergen%20-%202013%20-%20Positive%20impact%20game%20as%20a%20contribution%20to%20movement...pdf): PDF, 95 pages, 2013, Positive Impact Game as a Contribution to Movement Rehabilitation
 - [Google Scholar](https://scholar.google.com/citations?user=eTUW13oAAAAJ)
 - [LinkedIn](https://www.linkedin.com/in/j-brandstetter)
 

@@ -28,7 +28,7 @@ To include the psychological problems in a game I tried to reflect the situation
 
 ## Publications
 
-- [Positive Impact Game as a Contribution to Movement Rehabilitation](https://www.ims.tuwien.ac.at/publications/tuw-219779)
+- [Positive Impact Game as a Contribution to Movement Rehabilitation](https://repositum.tuwien.at/bitstream/20.500.12708/9519/2/Brandstetter%20Juergen%20-%202013%20-%20Positive%20impact%20game%20as%20a%20contribution%20to%20movement...pdf) (my master’s thesis)
 
 **Affiliation:** Vienna Institute of Technology\
 **My Job:** Master’s Student\
