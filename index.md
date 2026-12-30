@@ -92,6 +92,8 @@ I join start-ups to build applied AI: the product, the harness around the model,
 - 2017: [Robots Will Dominate the Use of Our Language](https://doi.org/10.1177/1059712317731606) Adaptive Behavior
 - 2017: [Persistent Lexical Entrainment in HRI](https://doi.org/10.1145/2909824.3020257) HRI
 - 2015: [Fidgebot: Working Out while Working](https://brandstetter.io/papers/Fidgebot_Working_Out_while_Working.pdf) HRI
+- 2015: [Participants Conform to Humans but Not to Humanoid Robots](http://dx.doi.org/10.1177/0261927X15584682) J. of Language & Social Psychology
+- 2014: [Participants Converge to Humans but Not to Humanoid Robots](https://brandstetter.io/papers/Participants_converge_to_humans_but_not_to_humanoid_robots_in_an_English_past_tense_formation_task.pdf) Language and Society
 - 2014: [A Peer Pressure Experiment with Robots](https://brandstetter.io/papers/A_peer_pressure_experiment_Recreation_of_the_Asch_conformity_experiment_with_robots.pdf) IROS
 - 2013: [Positive Impact Game as a Contribution to Movement Rehabilitation](https://repositum.tuwien.at/bitstream/20.500.12708/9519/2/Brandstetter%20Juergen%20-%202013%20-%20Positive%20impact%20game%20as%20a%20contribution%20to%20movement...pdf) Master’s thesis, [TU Wien](https://www.ims.tuwien.ac.at/publications/tuw-219779)
 
