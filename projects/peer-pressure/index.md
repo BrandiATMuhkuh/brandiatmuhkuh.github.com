@@ -10,13 +10,31 @@ url: https://brandstetter.io/projects/peer-pressure/
 
 Can a group of robots talk you into a wrong answer? My PhD experiments.
 
-During my PhD at the [HITLabNZ](http://www.hitlabnz.org/index.php?option=com_jresearch&view=member&task=show&id=356&Itemid=253) (University of Canterbury, New Zealand) I will ask two main questions. **First, what is the most persuasive technique for robots to change human speech. Second, how can this change influence people’s opinion.** To find and compare this techniques I use social science experiments as intellectual model. In my first experiment I recreated the famous [Asch](http://en.wikipedia.org/wiki/Asch_conformity_experiments) and [Sherif](http://en.wikipedia.org/wiki/Muzafer_Sherif) conformity experiments and extended them with regular and irregular words. The goal is to see if a group of social robots can create a conformity effect like humans. (*While writing this text, I was not done with collecting all data. The results will be added to this text as soon as I’m done with data collection.*) I believe it is important to understand how persuasive social robots can be and what this could mean for our social life. This would be especially of interest if most robots were developed by a hand full of companies and those companies could remotely change the robots behaviour. Mass media could/can not be used to change the opinion of humans since it misses the social interaction between media and consumer. Social robots on the other hand, could add exactly this missing link.
+For my PhD at the [HITLabNZ](http://www.hitlabnz.org/index.php?option=com_jresearch&view=member&task=show&id=356&Itemid=253) (University of Canterbury, New Zealand) I asked two main questions. **Can robots change the way people speak? And can that change what people think?** The short answer is yes, but only if people feel that the robot is one of them.
+
+## 1. A group of robots: no effect
+
+First I recreated the famous [Asch](http://en.wikipedia.org/wiki/Asch_conformity_experiments) and [Sherif](http://en.wikipedia.org/wiki/Muzafer_Sherif) conformity experiments, with lines and with regular and irregular words. The whole group gave the same wrong answer, and I watched whether the participant followed. When the group were human actors, people followed. When they were robots, people didn’t. My explanation: nobody felt part of the robots’ group.
+
+## 2. A robot on your team: it works
+
+So I put a person and a robot on the same team, in a map game they could only win together. The robot used unusual words for some of the symbols. People picked up those words and still used them after the robot had left the room. A human actor had a stronger effect, but the robot’s was real. When the robot used a more positive or negative word and people took it over, their feeling about the thing changed too.
+
+## 3. Many robots: one in ten is enough
+
+What if many people had a robot, and all robots used the same words? I couldn’t test that with real people, so I simulated it. When about 11% of the people had a robot, 95% of everyone ended up using the robots’ word.
+
+## Why it matters
+
+If a handful of companies make most of the robots, they could change the words of all of them at once, and with the words what people think. Mass media doesn’t have the social connection that makes this work. Robots do. In 2017 I wrote that voice assistants on phones might have the same effect. I only tested robots, but today a lot of people talk to an AI every day.
+
+The details are in [my thesis](https://brandstetter.io/papers/PhD_Thesis_Brandstetter_2017.pdf).
 
 \
 
 **Affiliation:** HIT Lab NZ, University of Canterbury\
 **My Job:** PhD Student\
-**My Age:** 26-27
+**My Age:** 26-30
 
 ## Technologies Used
 
