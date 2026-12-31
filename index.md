@@ -6,14 +6,20 @@ url: https://brandstetter.io/
 
 # Founding engineer and AI harness builder
 
-I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it. I also co-founded amy.app, an AI maths tutor, and did a PhD on how robots persuade people.
+I’m Jürgen, and I’ve been building software since I was 17. Back then it was [a PHP system that ran more than 300 websites](https://brandstetter.io/projects/high-scalable-cms/). Today it’s AI agents.
+
+These days I’m pretty much a Mastra expert. I build agents and the harness around them: tools, context and evals. I also love technical leadership: staying in the code myself, and helping junior developers become senior ones.
+
+In between I did [a PhD on how robots persuade people](https://brandstetter.io/projects/peer-pressure/), with stops at Oxford and Microsoft Research, and co-founded [amy.app](https://brandstetter.io/projects/amy/), an AI maths tutor from before AI was cool.
+
+I join start-ups to build the product, the AI and the engineering team that runs it. I live in Linz, Austria.
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
 ## What I do
 
 - **Founding engineer**: Architecture, product and code from the first version on, or as your interim Head of Engineering.
-- **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. I’m a Mastra expert: [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
+- **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
 - **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
 
 - ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
