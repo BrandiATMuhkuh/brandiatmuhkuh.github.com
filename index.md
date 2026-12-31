@@ -6,13 +6,13 @@ url: https://brandstetter.io/
 
 # Founding engineer and AI harness builder
 
-I’m Jürgen, and I’ve been building software since I was 17. Back then it was [a PHP system that ran more than 300 websites](https://brandstetter.io/projects/high-scalable-cms/). Today it’s AI agents.
+I’m Jürgen, and I’ve been building software since I was 13. At 17 it was [a PHP system that ran more than 300 websites](https://brandstetter.io/projects/high-scalable-cms/). Today it’s AI agents.
 
 These days I’m pretty much a Mastra expert. I build agents and the harness around them: tools, context and evals. I also love technical leadership: staying in the code myself, and helping junior developers become senior ones.
 
 In between I did [a PhD on how robots persuade people](https://brandstetter.io/projects/peer-pressure/), with stops at Oxford and Microsoft Research, and co-founded [amy.app](https://brandstetter.io/projects/amy/), an AI maths tutor from before AI was cool.
 
-I join start-ups to build the product, the AI and the engineering team that runs it. I’m very pragmatic, and I like to move fast. I live in Linz, Austria.
+I’ve always been entrepreneurial: at 12, I was the games and PlayStation chip dealer at my school. Now I join start-ups to build the product, the AI and the engineering team that runs it. I’m very pragmatic, and I like to move fast. I live in Linz, Austria.
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
