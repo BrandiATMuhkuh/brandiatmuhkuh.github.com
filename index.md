@@ -1,10 +1,10 @@
 ---
 title: "Jürgen Brandstetter, PhD"
-description: "Founding engineer, AI harness builder and Mastra expert. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."
+description: "Tech lead, AI harness builder and Mastra expert. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."
 url: https://brandstetter.io/
 ---
 
-# Founding engineer and AI harness builder
+# Tech lead and AI harness builder
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 

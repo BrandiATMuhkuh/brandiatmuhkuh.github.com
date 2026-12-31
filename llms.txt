@@ -1,6 +1,6 @@
 # Jürgen Brandstetter, PhD
 
-> Founding engineer and AI harness builder from Linz, Austria. Jürgen joins start-ups to build applied AI: the product, the harness around the model (tools, context, evals), and the engineering team that runs it. Mastra expert, former co-founder and CTO of amy.app, PhD in human-robot interaction.
+> Tech lead, founding engineer and AI harness builder from Linz, Austria. Jürgen joins start-ups to build applied AI: the product, the harness around the model (tools, context, evals), and the engineering team that runs it. Mastra expert, former co-founder and CTO of amy.app, PhD in human-robot interaction.
 
 This is Jürgen's personal website. Every page has a Markdown copy at the same address plus `index.md`. To get in touch, write to j@brandstetter.io.
 
