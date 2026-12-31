@@ -44,7 +44,7 @@ If something bothers the team, I want to hear it, and I take it to the people wh
 
 > “Don’t take the monkey.”
 
-A problem belongs to the engineer who works on it. I coach and help, but I don’t take the work away. That’s how people grow. The monkey comes from [a classic article](https://hbr.org/1999/11/management-time-whos-got-the-monkey) in Harvard Business Review.
+A problem belongs to the team member who works on it. I coach and help, but I don’t take the work away. That’s how people grow. The monkey comes from [a classic article](https://hbr.org/1999/11/management-time-whos-got-the-monkey) in Harvard Business Review.
 
 ## More work
 
