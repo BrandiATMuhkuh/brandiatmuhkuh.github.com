@@ -10,7 +10,9 @@ Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup 
 
 I’m very product/customer-focused and pragmatic. I like to move super fast. My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
 
-Recently I’m mostly building production AI systems, multiplayer harnesses, etc. Applied AI. I’m a big fan of automating back-office work: [enterprise RAG](https://brandstetter.io/projects/howie/), [invoice and inventory (IMS) automation](https://brandstetter.io/projects/vendora/), [accounting automation](https://brandstetter.io/projects/translucent/), [building industry automation](https://brandstetter.io/projects/howie/), [email automation](https://brandstetter.io/projects/stiglechner/), AI call agents. And [tutoring automation](https://brandstetter.io/projects/amy/) (but that’s not back office :D). I’m pretty much a Mastra expert.
+For the last couple of years I’ve been building applied, multiplayer AI systems and harnesses. Mostly to automate boring back-office work, like [invoices and inventory (IMS)](https://brandstetter.io/projects/vendora/), [accounting](https://brandstetter.io/projects/translucent/), [support emails](https://brandstetter.io/projects/stiglechner/), phone calls and [enterprise RAG for the building industry](https://brandstetter.io/projects/howie/). And [tutoring](https://brandstetter.io/projects/amy/), but that’s not back office :D
+
+My go-to framework is Mastra, where I consider myself pretty advanced. I’ve opened [more than 40 issues](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh) there.
 
 For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
 
