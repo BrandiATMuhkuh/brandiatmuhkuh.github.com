@@ -8,21 +8,13 @@ url: https://brandstetter.io/
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
-Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup spirit since I was 13 (now 40).
+I’m an AI engineer and senior full-stack developer, currently CTO at [Translucent](https://brandstetter.io/projects/translucent/). For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
 
-I’m very product/customer-focused and pragmatic. I like to move super fast. My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
+For the last couple of years I’ve been building applied AI. I’m talking: [enterprise search (RAG)](https://brandstetter.io/projects/howie/), [email automation](https://brandstetter.io/projects/stiglechner/), AI call agents, [invoice processing](https://brandstetter.io/projects/vendora/) and [accounting](https://brandstetter.io/projects/translucent/). Mostly with Mastra, see [my complaints](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh), I mean, tickets ;)
 
-For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
+I’m very product/customer-focused and pragmatic. I like to move super fast.
 
-For the last couple of years I’ve been building applied, multiplayer AI systems and harnesses. Mostly to automate back-office work, like [invoices and inventory (IMS)](https://brandstetter.io/projects/vendora/), [accounting](https://brandstetter.io/projects/translucent/), [support emails](https://brandstetter.io/projects/stiglechner/), phone calls and [enterprise search (RAG) for the building industry](https://brandstetter.io/projects/howie/). Yeah, there is also [AI tutoring](https://brandstetter.io/projects/amy/). Not really back office ;) So you see, I did AI before it was cool.
-
-BTW: My go-to agent framework is Mastra, where I consider myself pretty advanced. See [my complaints](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh), I mean, tickets ;)
-
-## What I do
-
-- **Founding engineer**: Architecture, product and code from the first version on, or as your interim Head of Engineering.
-- **AI and agent harnesses**: The part around the model: tools, context, checks and quality control. [Mastra’s case study](https://mastra.ai/customers/translucent) and [our workshop](https://www.youtube.com/watch?v=8SkQpFqIPIQ) show the accounting agent we built with it at Translucent.
-- **AI-first teams**: Hiring, mentoring, and training developers to build, review and debug with AI.
+My dream environment is an early-stage, fully remote startup. Talk to me: <j@brandstetter.io>
 
 - ![University of Oxford](https://brandstetter.io/images/frontpage/oxford-web.webp)
 - Mastra
