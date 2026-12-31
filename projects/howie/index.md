@@ -16,9 +16,9 @@ An AI brain for construction and real estate data. I was head of engineering.
 
 I was head of engineering and built the agent harness: the part that lets an AI search a company’s files, read what it finds and answer. I also hired and trained the team.
 
-[Video: Meet Howie and Ewa Lenart](https://www.youtube.com/watch?v=gF7QJ5dpdfM)
+[Video: Ewa Lenart presents Howie at NXT DEV 2025](https://www.youtube.com/watch?v=dO54qtRV0Yc)
 
-Ewa Lenart talks to Trending Topics about Howie and its first investment.
+Ewa Lenart, the founder, presents Howie at NXT DEV 2025. This is a short teaser; the [full talk](https://nxtaec.com/video/ai-knowledge-retrieval-in-minutes-the-new-norm-for-aec-firms-ewa-lenart-howie/) is at AEC Magazine.
 
 ## What I built
 
@@ -51,4 +51,4 @@ Ewa Lenart talks to Trending Topics about Howie and its first investment.
 
 - [Howie raises €600,000, led by Pi Labs](https://www.vestbee.com/insights/articles/howie-systems-secures-600k) (Vestbee)
 - [A six-figure investment from Dar Ventures](https://www.vestbee.com/insights/articles/howie-secures-six-figure) (Vestbee)
-- [Ewa Lenart at NXT DEV 2025](https://www.youtube.com/watch?v=dO54qtRV0Yc) (AEC Magazine, video)
+- [Meet Howie and Ewa Lenart](https://www.youtube.com/watch?v=gF7QJ5dpdfM) (Trending Topics, podcast)
