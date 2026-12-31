@@ -1,10 +1,10 @@
 ---
 title: "Jürgen Brandstetter, PhD"
-description: "Agent harness & factory builder, tech lead and Mastra expert. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."
+description: "Agent harness engineer, factory builder, tech lead and Mastra expert. I join start-ups to build applied AI: the product, the harness around the model, and the engineering team that runs it."
 url: https://brandstetter.io/
 ---
 
-# Agent harness & factory builder and tech lead
+# Agent harness engineer, factory builder and tech lead
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
