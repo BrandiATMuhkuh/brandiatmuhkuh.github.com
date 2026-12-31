@@ -6,13 +6,13 @@ url: https://brandstetter.io/
 
 # Founding engineer and AI harness builder
 
-Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial start-up spirit since I was 13 (I’m 40 now). I did [AI before it was cool](https://brandstetter.io/projects/amy/).
+Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup spirit since I was 13 (now 40). I did [AI before it was cool](https://brandstetter.io/projects/amy/).
 
-I love working with start-ups, because I’m fast and pragmatic. My favourite role is early-stage engineer, with responsibility for the team and the architecture.
+I’m very product/customer-focused and pragmatic. I like to move super fast (not only because of Cursor :D). My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
 
-Recently I’ve mostly been building AI products: agents, multiplayer harnesses and everything around them. I’m pretty much a Mastra expert.
+Recently I’m mostly building product AI systems, multiplayer harnesses, etc. I’m talking: [agentic enterprise RAG search](https://brandstetter.io/projects/howie/), [LLM-based email automation](https://brandstetter.io/projects/stiglechner/), AI call agents, [invoice processing](https://brandstetter.io/projects/vendora/). I’m pretty much a Mastra expert.
 
-I also did [a PhD on how robots persuade people](https://brandstetter.io/projects/peer-pressure/), with stops at Oxford and Microsoft Research. I live in Linz, Austria, and work remotely.
+For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
