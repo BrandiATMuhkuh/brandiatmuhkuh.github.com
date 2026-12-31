@@ -12,7 +12,7 @@ These days I’m pretty much a Mastra expert. I build agents and the harness aro
 
 In between I did [a PhD on how robots persuade people](https://brandstetter.io/projects/peer-pressure/), with stops at Oxford and Microsoft Research, and co-founded [amy.app](https://brandstetter.io/projects/amy/), an AI maths tutor from before AI was cool.
 
-I join start-ups to build the product, the AI and the engineering team that runs it. I live in Linz, Austria.
+I join start-ups to build the product, the AI and the engineering team that runs it. I’m very pragmatic, and I like to move fast. I live in Linz, Austria.
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
