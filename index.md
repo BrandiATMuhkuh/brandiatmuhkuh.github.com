@@ -10,7 +10,7 @@ Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup 
 
 I’m very product/customer-focused and pragmatic. I like to move super fast. My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
 
-For the last couple of years I’ve been building applied, multiplayer AI systems and harnesses. Mostly to automate boring back-office work, like [invoices and inventory (IMS)](https://brandstetter.io/projects/vendora/), [accounting](https://brandstetter.io/projects/translucent/), [support emails](https://brandstetter.io/projects/stiglechner/), phone calls and [enterprise RAG for the building industry](https://brandstetter.io/projects/howie/). And [tutoring](https://brandstetter.io/projects/amy/), but that’s not back office :D
+For the last couple of years I’ve been building applied, multiplayer AI systems and harnesses. Mostly to automate boring back-office work, like [invoices and inventory (IMS)](https://brandstetter.io/projects/vendora/), [accounting](https://brandstetter.io/projects/translucent/), [support emails](https://brandstetter.io/projects/stiglechner/), phone calls and [enterprise search (RAG) for the building industry](https://brandstetter.io/projects/howie/). And [tutoring](https://brandstetter.io/projects/amy/), but that’s not back office :D
 
 My go-to framework is Mastra, where I consider myself pretty advanced. I’ve opened [more than 40 issues](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh) there.
 
