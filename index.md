@@ -6,17 +6,17 @@ url: https://brandstetter.io/
 
 # Founding engineer and AI harness builder
 
+![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
+
 Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup spirit since I was 13 (now 40). I did [AI before it was cool](https://brandstetter.io/projects/amy/).
 
 I’m very product/customer-focused and pragmatic. I like to move super fast. My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
 
+For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
+
 For the last couple of years I’ve been building applied, multiplayer AI systems and harnesses. Mostly to automate boring back-office work, like [invoices and inventory (IMS)](https://brandstetter.io/projects/vendora/), [accounting](https://brandstetter.io/projects/translucent/), [support emails](https://brandstetter.io/projects/stiglechner/), phone calls and [enterprise search (RAG) for the building industry](https://brandstetter.io/projects/howie/). And [tutoring](https://brandstetter.io/projects/amy/), but that’s not back office :D
 
 My go-to agent framework is Mastra, where I consider myself pretty advanced. See [my complaints](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh), I mean, tickets ;)
-
-For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
-
-![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
 ## What I do
 
