@@ -8,7 +8,7 @@ url: https://brandstetter.io/
 
 ![Jürgen smiling at a table with four small robots](https://brandstetter.io/images/projects/myNaoFriends-web.webp)
 
-I’m an AI engineer and senior full-stack developer, currently CTO at [Translucent](https://brandstetter.io/projects/translucent/). For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
+I’m an AI engineer and seasoned developer (~20 years), always working at the forefront of what’s possible. Currently, I’m CTO at [Translucent](https://brandstetter.io/projects/translucent/). For ~7 years, I was co-founder and CTO of an ed-tech company called [amy.app](https://brandstetter.io/projects/amy/). My co-founder and I scaled the company to about 25 employees. Before that, I earned a [PhD in Human-Robot Interaction](https://brandstetter.io/projects/peer-pressure/) in NZ and Oxford.
 
 For the last couple of years I’ve been building applied AI. I’m talking: [enterprise search (RAG)](https://brandstetter.io/projects/howie/), [email automation](https://brandstetter.io/projects/stiglechner/), AI call agents, [invoice processing](https://brandstetter.io/projects/vendora/) and [accounting](https://brandstetter.io/projects/translucent/). Mostly with Mastra, see [my complaints](https://github.com/mastra-ai/mastra/issues?q=is%3Aissue+author%3ABrandiATMuhkuh), I mean, tickets ;)
 
