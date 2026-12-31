@@ -8,7 +8,7 @@ url: https://brandstetter.io/
 
 Hi, I’m Jürgen. I’ve been living and breathing the entrepreneurial startup spirit since I was 13 (now 40). I did [AI before it was cool](https://brandstetter.io/projects/amy/).
 
-I’m very product/customer-focused and pragmatic. I like to move super fast (not only because of Cursor :D). My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
+I’m very product/customer-focused and pragmatic. I like to move super fast. My favorite role is early-stage engineer, responsible for the team and the architecture. My dream environment is an early-stage, fully remote startup.
 
 Recently I’m mostly building product AI systems, multiplayer harnesses, etc. I’m talking: [agentic enterprise RAG search](https://brandstetter.io/projects/howie/), [LLM-based email automation](https://brandstetter.io/projects/stiglechner/), AI call agents, [invoice processing](https://brandstetter.io/projects/vendora/). I’m pretty much a Mastra expert.
 
